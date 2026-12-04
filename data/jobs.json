@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-04 15:00",
- "count": 53,
+ "updated_at": "2026-12-04 21:54",
+ "count": 59,
  "jobs": [
   {
    "id": "yjs:008153400",
@@ -352,6 +352,27 @@
    "active": true
   },
   {
+   "id": "yjs:008161606",
+   "title": "医美销售培训生",
+   "company": "深圳半岛医疗集团股份有限公司",
+   "city": "全国",
+   "url": "https://www.yingjiesheng.com/job-008-161-606.html",
+   "posted": "2026-12-04",
+   "source": "应届生求职网",
+   "origin": "广州商学院",
+   "cat": "专业不限",
+   "score": 50,
+   "track": "market",
+   "kind": "校招",
+   "reasons": [
+    "销售/客户",
+    "管培生"
+   ],
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "active": true
+  },
+  {
    "id": "yjs:008159176",
    "title": "分布式光伏销售工程师（可转正",
    "company": "上海揽能新能源科技有限公司",
@@ -410,6 +431,26 @@
    "kind": "校招",
    "reasons": [
     "销售/客户",
+    "管培生"
+   ],
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "active": true
+  },
+  {
+   "id": "yjs:008161773",
+   "title": "PM管培生",
+   "company": "上海旺旺食品集团有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-161-773.html",
+   "posted": "2026-12-04",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "媒体广告",
+   "score": 48,
+   "track": "market",
+   "kind": "校招",
+   "reasons": [
     "管培生"
    ],
    "first_seen": "2026-12-04",
@@ -540,6 +581,27 @@
    "active": true
   },
   {
+   "id": "yjs:008161687",
+   "title": "资产运营岗实习生（品牌推介方向）",
+   "company": "上海中艺抽纱有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-161-687.html",
+   "posted": "2026-12-04",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "管理",
+   "score": 43,
+   "track": "market",
+   "kind": "实习",
+   "reasons": [
+    "市场/品牌",
+    "运营/内容"
+   ],
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "active": true
+  },
+  {
    "id": "yjs:008160184",
    "title": "制剂销售储备",
    "company": "南通江山农药化工股份有限公司",
@@ -554,6 +616,26 @@
    "kind": "校招",
    "reasons": [
     "销售/客户"
+   ],
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "active": true
+  },
+  {
+   "id": "yjs:008150779",
+   "title": "管培生-商品管理（上海） (MJ001214)",
+   "company": "高济医药有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-150-779.html",
+   "posted": "2026-12-04",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "管理",
+   "score": 40,
+   "track": "market",
+   "kind": "校招",
+   "reasons": [
+    "管培生"
    ],
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-04",
@@ -723,6 +805,26 @@
    "active": true
   },
   {
+   "id": "yjs:008158130",
+   "title": "政策与传播实习生(tic)",
+   "company": "上海浦东新区公共人事服务中心有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-158-130.html",
+   "posted": "2026-11-27",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "媒体广告",
+   "score": 36,
+   "track": "market",
+   "kind": "实习",
+   "reasons": [
+    "市场/品牌"
+   ],
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "active": true
+  },
+  {
    "id": "yjs:008157729",
    "title": "Digital Marketing Intern",
    "company": "昕诺飞照明科技（上海）有限公司",
@@ -823,6 +925,26 @@
    "active": true
   },
   {
+   "id": "yjs:008161723",
+   "title": "销售工程师（应届生）",
+   "company": "上海福柯斯智能科技有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-161-723.html",
+   "posted": "2026-12-04",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "天文地理",
+   "score": 35,
+   "track": "market",
+   "kind": "校招",
+   "reasons": [
+    "销售/客户"
+   ],
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "active": true
+  },
+  {
    "id": "yjs:008160112",
    "title": "操作/销售培训生（工程项目物流）",
    "company": "德高国际物流（上海）有限公司",
@@ -906,25 +1028,20 @@
    "active": true
   },
   {
-   "id": "wd:jj:R-103998",
-   "title": "医美产品数字营销实习生",
-   "company": "强生 J&J",
+   "id": "yjs:008161844",
+   "title": "营销实习生",
+   "company": "世界图书出版上海有限公司",
    "city": "上海",
-   "industry": "医疗健康",
-   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Shanghai-China/_R-103998",
-   "source": "外企官网",
-   "origin": "Workday 官方招聘页",
-   "posted": "2026-12-03",
-   "deadline": "2026-12-31",
-   "exp_years": 1,
-   "detail": true,
-   "desc_hint": "",
+   "url": "https://www.yingjiesheng.com/job-008-161-844.html",
+   "posted": "2026-12-04",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "专业不限",
    "score": 28,
    "track": "market",
    "kind": "实习",
    "reasons": [
-    "市场/品牌",
-    "1年经验即可"
+    "市场/品牌"
    ],
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-04",
@@ -951,6 +1068,31 @@
    "active": true
   },
   {
+   "id": "wd:jj:R-103998",
+   "title": "医美产品数字营销实习生",
+   "company": "强生 J&J",
+   "city": "上海",
+   "industry": "医疗健康",
+   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Shanghai-China/_R-103998",
+   "source": "外企官网",
+   "origin": "Workday 官方招聘页",
+   "posted": "2026-12-03",
+   "deadline": "2026-12-31",
+   "exp_years": 1,
+   "detail": true,
+   "desc_hint": "",
+   "score": 28,
+   "track": "market",
+   "kind": "实习",
+   "reasons": [
+    "市场/品牌",
+    "1年经验即可"
+   ],
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "active": true
+  },
+  {
    "id": "yjs:008160455",
    "title": "市场实习生",
    "company": "上海衡封新材料科技有限公司",
@@ -960,29 +1102,6 @@
    "source": "应届生求职网",
    "origin": "前程无忧(51JOB)",
    "cat": "化学化工",
-   "score": 28,
-   "track": "market",
-   "kind": "实习",
-   "reasons": [
-    "市场/品牌"
-   ],
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "active": true
-  },
-  {
-   "id": "wd:jj:R-100677",
-   "title": "Communication and Public Affairs Intern",
-   "company": "强生 J&J",
-   "city": "上海",
-   "industry": "医疗健康",
-   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Shanghai-China/Communication-and-Public-Affairs-Intern_R-100677",
-   "source": "外企官网",
-   "origin": "Workday 官方招聘页",
-   "posted": "2026-12-01",
-   "deadline": "2026-12-22",
-   "detail": true,
-   "desc_hint": "",
    "score": 28,
    "track": "market",
    "kind": "实习",
@@ -1014,15 +1133,18 @@
    "active": true
   },
   {
-   "id": "yjs:008158130",
-   "title": "政策与传播实习生(tic)",
-   "company": "上海浦东新区公共人事服务中心有限公司",
+   "id": "wd:jj:R-100677",
+   "title": "Communication and Public Affairs Intern",
+   "company": "强生 J&J",
    "city": "上海",
-   "url": "https://www.yingjiesheng.com/job-008-158-130.html",
-   "posted": "2026-11-27",
-   "source": "应届生求职网",
-   "origin": "前程无忧(51JOB)",
-   "cat": "专业不限",
+   "industry": "医疗健康",
+   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Shanghai-China/Communication-and-Public-Affairs-Intern_R-100677",
+   "source": "外企官网",
+   "origin": "Workday 官方招聘页",
+   "posted": "2026-12-01",
+   "deadline": "2026-12-22",
+   "detail": true,
+   "desc_hint": "",
    "score": 28,
    "track": "market",
    "kind": "实习",
