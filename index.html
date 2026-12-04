@@ -218,13 +218,15 @@ function appliedFor(job){
 function renderHead(){
   if (STATUS){
     $('#checked').textContent = STATUS.checked_at || '—';
-    $('#srcs').innerHTML = Object.entries(STATUS.sources||{}).map(([k,v]) =>
-      `<span class="dot ${v.ok?'':'bad'}"></span>${esc(k)}`).join('');
-    const age = (Date.now() - Date.parse((STATUS.checked_at||'').replace(' ','T')+':00+08:00'))/3600e3;
-    const bad = Object.entries(STATUS.sources||{}).filter(([k,v])=>!v.ok).map(([k])=>k);
+    const hrs = s => s ? (Date.now() - Date.parse(s.replace(' ','T')+':00+08:00'))/3600e3 : 1e9;
+    const LIMIT = { '应届生求职网': 12, '外企官网': 36 };
+    const srcs = Object.entries(STATUS.sources||{});
+    $('#srcs').innerHTML = srcs.map(([k,v]) => {
+      const fresh = v.last_ok && hrs(v.last_ok) <= (LIMIT[k]||24);
+      return `<span class="dot ${fresh?'':'bad'}"></span>${esc(k)} ${esc((v.last_ok||'').slice(5))}`;
+    }).join('');
     const msgs = [];
-    if (age > 14) msgs.push(`数据已 ${Math.floor(age)} 小时没有更新，自动任务可能停了。`);
-    if (bad.length) msgs.push(`本次没抓到：${bad.join('、')}（沿用之前的数据）。`);
+    srcs.forEach(([k,v]) => { const h = hrs(v.last_ok); if (h > (LIMIT[k]||24)) msgs.push(`${k} 已 ${h>1e8?'很久':Math.floor(h)+' 小时'}没有更新成功（页面沿用之前的数据）。`); });
     if (msgs.length){ $('#warn').style.display='block'; $('#warn').textContent = msgs.join(' '); }
   }
   const live = JOBS.filter(j => j.active!==false);

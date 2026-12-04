@@ -1,3 +1,4 @@
 __pycache__/
 .claude/
 *.pyc
+local_update.log

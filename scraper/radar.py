@@ -273,15 +273,26 @@ def save(name, obj):
 
 
 def main():
+    # --only yjs：只抓应届生（云端用，外企官网对云服务器限流）；--only wd：只抓外企官网（本机定时任务用）
+    only = sys.argv[sys.argv.index('--only') + 1] if '--only' in sys.argv else 'all'
     old_list = load('jobs.json', {'jobs': []}).get('jobs', [])
     old = {j['id']: j for j in old_list}
-    status = {'checked_at': NOW.strftime('%Y-%m-%d %H:%M'), 'sources': {}}
+    prev_status = load('status.json', {}) or {}
+    stamp = NOW.strftime('%Y-%m-%d %H:%M')
+    status = {'checked_at': stamp, 'sources': dict(prev_status.get('sources', {}))}
 
-    yjs, yerr = fetch_yjs()
-    status['sources']['应届生求职网'] = {'ok': len(yjs) > 0, 'raw': len(yjs), 'errors': yerr}
-    wd, werr, ok_tenants = fetch_workday(old)
-    status['sources']['外企官网'] = {'ok': len(ok_tenants) >= len({w[0] for w in WORKDAY}) // 2,
-                                 'kept': len(wd), 'companies_ok': len(ok_tenants), 'errors': werr}
+    def put(name, ok, **kw):
+        last_ok = stamp if ok else status['sources'].get(name, {}).get('last_ok')
+        status['sources'][name] = {'ok': ok, 'checked_at': stamp, 'last_ok': last_ok, **kw}
+
+    yjs, wd, ok_tenants = [], [], set()
+    if only in ('all', 'yjs'):
+        yjs, yerr = fetch_yjs()
+        put('应届生求职网', len(yjs) > 0, raw=len(yjs), errors=yerr)
+    if only in ('all', 'wd'):
+        wd, werr, ok_tenants = fetch_workday(old)
+        put('外企官网', len(ok_tenants) >= len({w[0] for w in WORKDAY}) // 2,
+            kept=len(wd), companies_ok=len(ok_tenants), errors=werr)
 
     seen_now = {}
     for it in yjs:
