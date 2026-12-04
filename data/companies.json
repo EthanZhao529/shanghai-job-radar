@@ -1,0 +1,225 @@
+{
+ "note": "公司池：按她的简历筛的上海目标公司。track: cross=专业×市场交叉(最推荐) / market=市场类 / env=环境本专业",
+ "groups": [
+  {
+   "key": "cross",
+   "title": "专业 × 市场交叉（最推荐）",
+   "desc": "环保 / 仪器 / 检测 / 水处理公司里的市场、应用、技术销售岗：环境背景在这里是加分项，不是负担。",
+   "items": [
+    {
+     "name": "赛默飞 Thermo Fisher",
+     "industry": "分析仪器",
+     "why": "做过原子吸收法测重金属、水样采集全流程，仪器公司的应用与市场岗正需要懂检测的人",
+     "roles": "应用工程师 / 产品专员 / 市场专员 / 销售代表",
+     "link": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers",
+     "link_label": "官网招聘（Workday）"
+    },
+    {
+     "name": "安捷伦 Agilent",
+     "industry": "分析仪器",
+     "why": "色谱、光谱、原子吸收是环境检测的主力仪器；有单独的学生 / 应届通道",
+     "roles": "市场专员 / 技术方案专员 / 实习生",
+     "link": "https://agilent.wd5.myworkdayjobs.com/Agilent_Student_Careers",
+     "link_label": "学生与应届通道"
+    },
+    {
+     "name": "岛津 Shimadzu（中国）",
+     "industry": "分析仪器",
+     "why": "日系仪器龙头，中国总部在上海，环境监测仪器线与她的检测经历对口",
+     "roles": "应用工程师 / 销售工程师 / 市场",
+     "link": "https://www.shimadzu.com.cn/",
+     "link_label": "官网"
+    },
+    {
+     "name": "艺康 Ecolab（纳尔科水处理）",
+     "industry": "水处理",
+     "why": "课程学过水与废水处理工程，设计过「混凝+膜分离」工艺，对口工业水处理的技术销售与工艺岗",
+     "roles": "技术销售 / 废水工艺工程师 / 项目助理",
+     "link": "https://ecolab.wd1.myworkdayjobs.com/Ecolab_External",
+     "link_label": "官网招聘（Workday）"
+    },
+    {
+     "name": "沃茨水工业 Watts",
+     "industry": "水工业",
+     "why": "亚太中东非总部在上海，水系统产品公司，市场与商务岗需要懂水的人",
+     "roles": "市场 / 商务 / 产品",
+     "link": "https://wattswater.wd5.myworkdayjobs.com/External",
+     "link_label": "官网招聘（Workday）"
+    },
+    {
+     "name": "SGS 通标",
+     "industry": "检测认证",
+     "why": "全球主要检测认证机构之一，上海有分公司与实验室；采样和重金属检测经历直接可用",
+     "roles": "环境检测 / 客户经理 / 市场 / 管培",
+     "link": "https://www.sgsgroup.com.cn/zh-cn",
+     "link_label": "官网"
+    },
+    {
+     "name": "必维 Bureau Veritas",
+     "industry": "检测认证·低碳",
+     "why": "检验检测 + 低碳合规服务，LCA 碳足迹核算经历对口碳与 ESG 服务线",
+     "roles": "碳核查 / ESG 顾问助理 / 客户经理",
+     "link": "https://www.bureauveritas.cn/",
+     "link_label": "官网"
+    },
+    {
+     "name": "TÜV 南德",
+     "industry": "检测认证",
+     "why": "外资检测认证，上海有分支机构与实验室，也做可持续发展服务",
+     "roles": "检测工程师 / 可持续发展 / 销售",
+     "link": "https://www.tuvsud.cn/zh-cn/careers",
+     "link_label": "官网招聘"
+    },
+    {
+     "name": "Intertek 天祥",
+     "industry": "检测认证",
+     "why": "外资检测认证，环境与化学检测线和她的实验经历相关",
+     "roles": "检测 / 客户服务 / 销售",
+     "link": "https://www.intertek.com.cn/",
+     "link_label": "官网"
+    },
+    {
+     "name": "谱尼测试 PONY",
+     "industry": "检测认证",
+     "why": "国内第三方检测机构，环境检测是主要业务之一",
+     "roles": "环境检测 / 销售 / 市场",
+     "link": "https://www.ponytest.com/",
+     "link_label": "官网"
+    },
+    {
+     "name": "华测检测 CTI",
+     "industry": "检测认证",
+     "why": "国内检测龙头（创业板 300012），环境检测是主力业务之一",
+     "roles": "环境检测 / 销售 / 管培",
+     "link": "https://www.cti-cert.com/",
+     "link_label": "官网"
+    }
+   ]
+  },
+  {
+   "key": "esg",
+   "title": "ESG / 碳 / 可持续发展",
+   "desc": "LCA 碳足迹核算 + 环境风险评估 = 这个方向的入门门票，上海是国内 ESG 公司最集中的城市之一。",
+   "items": [
+    {
+     "name": "ERM 环境资源管理",
+     "industry": "环境/ESG咨询",
+     "why": "全球最大的纯环境与可持续发展咨询公司之一，上海办公室有环境影响评价、尽调、可持续发展团队",
+     "roles": "咨询助理 / 可持续发展实习生（早期职业通道）",
+     "link": "https://erm.wd3.myworkdayjobs.com/ERM_EarlyCareers",
+     "link_label": "早期职业通道"
+    },
+    {
+     "name": "妙盈科技 MioTech",
+     "industry": "ESG数据",
+     "why": "ESG 数据与碳管理科技公司，需要懂环境指标、能读英文报告的人",
+     "roles": "ESG 分析师 / 数据研究 / 市场",
+     "link": "https://www.miotech.com/zh-CN",
+     "link_label": "官网"
+    },
+    {
+     "name": "远景科技 Envision",
+     "industry": "新能源·碳管理",
+     "why": "上海总部，风电储能 + 方舟碳管理平台，可持续发展与市场岗都有",
+     "roles": "可持续发展 / 碳管理 / 市场",
+     "link": "https://www.envision-group.com/",
+     "link_label": "官网"
+    }
+   ]
+  },
+  {
+   "key": "market",
+   "title": "市场类（外企快消 / 管培）",
+   "desc": "市场岗大多不限专业，看重表达、英文和执行力；外企在上海集中，官网可直接看上海在招岗位。",
+   "items": [
+    {
+     "name": "亿滋 Mondelēz",
+     "industry": "快消",
+     "why": "官网实测上海在招岗位多（市场、商务、数字化等），也有管培项目",
+     "roles": "市场 / 商务拓展 / 管培",
+     "link": "https://mdlz.wd3.myworkdayjobs.com/External",
+     "link_label": "官网招聘（Workday）"
+    },
+    {
+     "name": "玛氏 Mars",
+     "industry": "快消",
+     "why": "官网实测上海在招销售运营、法规等多类岗位，管培生项目口碑好",
+     "roles": "市场 / 销售运营 / 管培",
+     "link": "https://mars.wd3.myworkdayjobs.com/External",
+     "link_label": "官网招聘（Workday）"
+    },
+    {
+     "name": "可口可乐 Coca-Cola",
+     "industry": "快消",
+     "why": "官网实测上海在招品牌管理、生产等岗位",
+     "roles": "品牌 / 市场 / 管培",
+     "link": "https://coke.wd1.myworkdayjobs.com/coca-cola-careers",
+     "link_label": "官网招聘（Workday）"
+    },
+    {
+     "name": "强生 J&J",
+     "industry": "医疗健康",
+     "why": "上海有大量市场、传播实习与 LDP 项目，实习可作为转正入口",
+     "roles": "数字营销实习 / 传播实习 / LDP",
+     "link": "https://jj.wd5.myworkdayjobs.com/JJ",
+     "link_label": "官网招聘（Workday）"
+    },
+    {
+     "name": "欧莱雅 L'Oréal",
+     "industry": "美妆",
+     "why": "中国总部在上海，管培生与市场岗多",
+     "roles": "管培生 / 市场 / 电商",
+     "link": "https://careers.loreal.com/en",
+     "link_label": "官网招聘"
+    }
+   ]
+  },
+  {
+   "key": "env",
+   "title": "环境本专业（国企 / 设计院 / 水务）",
+   "desc": "本科水文水资源 + 硕士环境，对口给排水、水环境设计和水务运营；国企校招大多集中在秋招与春招两个窗口。",
+   "items": [
+    {
+     "name": "上海城投（集团）",
+     "industry": "水务·环境",
+     "why": "上海市属国企，旗下城投水务、城投环境、污水处理公司，水务运营与环境岗集中",
+     "roles": "水务运营 / 环境工程 / 管培",
+     "link": "https://www.chengtou.com/",
+     "link_label": "官网"
+    },
+    {
+     "name": "上海市政工程设计研究总院",
+     "industry": "设计院",
+     "why": "给排水、水环境设计强院，往届招聘专业包含环境科学与工程",
+     "roles": "给排水 / 水环境设计",
+     "link": "https://www.smedi.com/",
+     "link_label": "官网"
+    },
+    {
+     "name": "三峡集团·上海勘测设计研究院",
+     "industry": "设计院",
+     "why": "主业含生态环保与资源循环利用，通过三峡集团统一校招投递",
+     "roles": "生态环保 / 水利设计",
+     "link": "https://www.sidri.com/",
+     "link_label": "官网"
+    },
+    {
+     "name": "上海电气集团（含电气环保）",
+     "industry": "装备·环保",
+     "why": "上海市属国企，校招统一走招聘官网",
+     "roles": "环保工程 / 项目 / 市场",
+     "link": "https://sec.hotjob.cn/",
+     "link_label": "招聘官网"
+    },
+    {
+     "name": "国聘（国企校招汇总）",
+     "industry": "平台",
+     "why": "央企国企校招集中发布平台，可按上海、环境专业筛",
+     "roles": "按专业筛：环境科学与工程 / 水文水资源",
+     "link": "https://www.iguopin.com/",
+     "link_label": "国聘官网"
+    }
+   ]
+  }
+ ]
+}

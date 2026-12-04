@@ -1,0 +1,16 @@
+{
+ "checked_at": "2026-12-04 11:42",
+ "sources": {
+  "应届生求职网": {
+   "ok": true,
+   "raw": 210,
+   "errors": []
+  },
+  "外企官网": {
+   "ok": true,
+   "kept": 31,
+   "errors": []
+  }
+ },
+ "total": 53
+}

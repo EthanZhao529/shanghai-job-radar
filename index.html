@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>上海岗位雷达</title>
+<meta name="description" content="上海 · 环境 × 市场方向岗位，每天自动更新">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F766E'/%3E%3Ccircle cx='32' cy='32' r='18' fill='none' stroke='%23fff' stroke-width='4' opacity='.5'/%3E%3Ccircle cx='32' cy='32' r='8' fill='none' stroke='%23fff' stroke-width='4'/%3E%3Cpath d='M32 32 L48 18' stroke='%23FDBA74' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#F6F7F4; --panel:#FFFFFF; --ink:#16211F; --ink2:#4B5754; --ink3:#87918E; --line:#E3E7E3;
+  --teal:#0F766E; --teal-soft:#E3F2EF; --amber:#C2410C; --amber-soft:#FDEEE4; --violet:#6D28D9; --violet-soft:#EFE9FC;
+  --green:#15803D; --red:#B91C1C; --chip:#F0F2EF; --shadow:0 1px 2px rgba(16,24,22,.05),0 4px 16px rgba(16,24,22,.05);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0E1312; --panel:#161C1B; --ink:#E7ECEA; --ink2:#A9B4B1; --ink3:#6E7976; --line:#26302E;
+  --teal:#2DD4BF; --teal-soft:#123230; --amber:#FB923C; --amber-soft:#3A2416; --violet:#A78BFA; --violet-soft:#2A2140;
+  --green:#4ADE80; --red:#F87171; --chip:#1F2726; --shadow:none;}}
+:root[data-theme="dark"]{
+  --bg:#0E1312; --panel:#161C1B; --ink:#E7ECEA; --ink2:#A9B4B1; --ink3:#6E7976; --line:#26302E;
+  --teal:#2DD4BF; --teal-soft:#123230; --amber:#FB923C; --amber-soft:#3A2416; --violet:#A78BFA; --violet-soft:#2A2140;
+  --green:#4ADE80; --red:#F87171; --chip:#1F2726; --shadow:none;}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px 64px}
+header{padding:28px 0 14px;display:flex;gap:16px;align-items:flex-end;justify-content:space-between;flex-wrap:wrap}
+.brand{display:flex;gap:12px;align-items:center}
+.logo{width:42px;height:42px;border-radius:11px;background:var(--teal);display:grid;place-items:center;flex:none}
+h1{margin:0;font-size:24px;letter-spacing:.02em}
+.sub{color:var(--ink3);font-size:13px;margin-top:2px}
+.upd{font-size:12.5px;color:var(--ink2);text-align:right}
+.upd b{font-weight:600;color:var(--ink)}
+.dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin:0 4px 1px 10px;background:var(--green)}
+.dot.bad{background:var(--red)}
+.btn{border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:8px;padding:6px 11px;font:inherit;font-size:13px;cursor:pointer}
+.btn:hover{border-color:var(--ink3)}
+.warn{display:none;background:var(--amber-soft);color:var(--amber);border-radius:10px;padding:10px 14px;margin:6px 0 10px;font-size:13.5px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:8px 0 18px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;box-shadow:var(--shadow)}
+.stat .n{font-size:24px;font-weight:700;font-variant-numeric:tabular-nums}
+.stat .l{font-size:12.5px;color:var(--ink3)}
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin-bottom:14px;overflow-x:auto}
+.tab{border:0;background:none;color:var(--ink2);font:inherit;font-size:15px;padding:10px 14px;cursor:pointer;border-bottom:2px solid transparent;white-space:nowrap}
+.tab.on{color:var(--ink);border-bottom-color:var(--teal);font-weight:600}
+.tab .c{font-size:12px;color:var(--ink3);margin-left:4px}
+.filters{display:flex;flex-direction:column;gap:8px;margin-bottom:14px}
+.frow{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.flabel{font-size:12.5px;color:var(--ink3);width:34px;flex:none}
+.chipbtn{border:1px solid var(--line);background:var(--panel);color:var(--ink2);border-radius:999px;padding:4px 12px;font:inherit;font-size:13px;cursor:pointer}
+.chipbtn.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.search{flex:1;min-width:160px;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:8px;padding:7px 11px;font:inherit;font-size:14px}
+select.search{flex:none;min-width:0}
+.toggle{font-size:13px;color:var(--ink2);display:flex;align-items:center;gap:5px;cursor:pointer;user-select:none}
+.count{font-size:13px;color:var(--ink3);margin:2px 0 10px}
+.list{display:grid;gap:10px}
+.job{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:13px 15px 12px 17px;position:relative;box-shadow:var(--shadow)}
+.job::before{content:"";position:absolute;left:0;top:12px;bottom:12px;width:4px;border-radius:0 4px 4px 0;background:var(--teal)}
+.job.market::before{background:var(--amber)}
+.job.cross::before{background:var(--violet)}
+.job.done{opacity:.55}
+.jtop{display:flex;gap:10px;justify-content:space-between;align-items:flex-start}
+.jt{font-size:16px;font-weight:600;line-height:1.4;text-decoration:none}
+.jt:hover{text-decoration:underline}
+.jc{color:var(--ink2);font-size:13.5px;margin-top:2px}
+.score{flex:none;text-align:center;min-width:44px}
+.score .v{font-size:18px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1}
+.score .k{font-size:11px;color:var(--ink3)}
+.tags{display:flex;gap:5px;flex-wrap:wrap;margin-top:8px}
+.tag{font-size:12px;padding:1px 8px;border-radius:6px;background:var(--chip);color:var(--ink2)}
+.tag.t-market{background:var(--amber-soft);color:var(--amber)}
+.tag.t-env{background:var(--teal-soft);color:var(--teal)}
+.tag.t-cross{background:var(--violet-soft);color:var(--violet)}
+.tag.new{background:var(--green);color:#fff}
+.tag.kind{border:1px solid var(--line);background:none}
+.tag.warnt{color:var(--red)}
+.jfoot{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:9px;flex-wrap:wrap}
+.meta{font-size:12.5px;color:var(--ink3)}
+.meta b{color:var(--ink2);font-weight:500}
+.meta .dl{color:var(--red);font-weight:600}
+.acts{display:flex;gap:6px}
+.applied{font-size:12.5px;color:var(--green);font-weight:600}
+.empty{padding:40px 0;text-align:center;color:var(--ink3)}
+.group{margin-bottom:26px}
+.group h2{font-size:17px;margin:0 0 3px}
+.group .gd{font-size:13.5px;color:var(--ink2);margin-bottom:10px}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}
+.co{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:13px 15px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:6px}
+.co .nm{font-weight:600;font-size:15.5px}
+.co .ind{font-size:12px;color:var(--ink3);margin-left:6px;font-weight:400}
+.co .why{font-size:13.5px;color:var(--ink2)}
+.co .rl{font-size:12.5px;color:var(--ink3)}
+.co .lk{margin-top:auto;display:flex;gap:6px;flex-wrap:wrap;padding-top:4px}
+.co .lk a{font-size:13px;text-decoration:none;border:1px solid var(--line);border-radius:7px;padding:4px 10px}
+.co .lk a:hover{border-color:var(--ink3)}
+.co .nowjobs{font-size:12.5px;color:var(--violet)}
+table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:14px}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12.5px;color:var(--ink3);font-weight:500;background:var(--chip)}
+tr:last-child td{border-bottom:0}
+.st{font-size:12.5px;padding:1px 8px;border-radius:6px;background:var(--chip);white-space:nowrap}
+.st.good{background:var(--teal-soft);color:var(--teal)}
+.st.bad{background:var(--amber-soft);color:var(--amber)}
+footer{margin-top:36px;font-size:12.5px;color:var(--ink3);line-height:1.8}
+@media (max-width:640px){
+  header{padding-top:18px}
+  .upd{text-align:left}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .stat .n{font-size:21px}
+  .jt{font-size:15.5px}
+  .tbl-wrap{overflow-x:auto}
+  table{font-size:13px;min-width:560px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <div class="logo"><svg width="26" height="26" viewBox="0 0 64 64"><circle cx="32" cy="32" r="22" fill="none" stroke="#fff" stroke-width="4" opacity=".45"/><circle cx="32" cy="32" r="10" fill="none" stroke="#fff" stroke-width="4"/><path d="M32 32 L50 16" stroke="#FDBA74" stroke-width="6" stroke-linecap="round"/></svg></div>
+      <div><h1>上海岗位雷达</h1><div class="sub">环境 × 市场 · 2027 届 · 每天自动更新</div></div>
+    </div>
+    <div class="upd">
+      <div>上次检查 <b id="checked">—</b> <button class="btn" id="reload" style="margin-left:6px">刷新</button></div>
+      <div id="srcs" style="margin-top:4px"></div>
+    </div>
+  </header>
+  <div class="warn" id="warn"></div>
+  <div class="stats">
+    <div class="stat"><div class="n" id="s-all">—</div><div class="l">在招岗位</div></div>
+    <div class="stat"><div class="n" id="s-new">—</div><div class="l">近 3 天新增</div></div>
+    <div class="stat"><div class="n" id="s-camp">—</div><div class="l">校招 / 管培</div></div>
+    <div class="stat"><div class="n" id="s-app">—</div><div class="l">已投递</div></div>
+  </div>
+  <nav class="tabs">
+    <button class="tab on" data-tab="jobs">岗位<span class="c" id="c-jobs"></span></button>
+    <button class="tab" data-tab="cos">目标公司<span class="c" id="c-cos"></span></button>
+    <button class="tab" data-tab="applied">投递记录<span class="c" id="c-app"></span></button>
+  </nav>
+
+  <section id="v-jobs">
+    <div class="filters">
+      <div class="frow"><span class="flabel">方向</span>
+        <button class="chipbtn on" data-f="track" data-v="">全部</button>
+        <button class="chipbtn" data-f="track" data-v="cross">专业×市场</button>
+        <button class="chipbtn" data-f="track" data-v="market">市场</button>
+        <button class="chipbtn" data-f="track" data-v="env">环境</button>
+      </div>
+      <div class="frow"><span class="flabel">类型</span>
+        <button class="chipbtn on" data-f="kind" data-v="">全部</button>
+        <button class="chipbtn" data-f="kind" data-v="校招">校招 / 管培</button>
+        <button class="chipbtn" data-f="kind" data-v="社招">社招</button>
+        <button class="chipbtn" data-f="kind" data-v="实习">实习</button>
+      </div>
+      <div class="frow"><span class="flabel">时间</span>
+        <button class="chipbtn on" data-f="days" data-v="">全部</button>
+        <button class="chipbtn" data-f="days" data-v="3">3 天内</button>
+        <button class="chipbtn" data-f="days" data-v="7">7 天内</button>
+        <button class="chipbtn" data-f="days" data-v="14">14 天内</button>
+      </div>
+      <div class="frow">
+        <input class="search" id="q" placeholder="搜公司或岗位，如：检测、品牌、管培">
+        <select class="search" id="sort"><option value="score">按匹配度</option><option value="date">按发布时间</option></select>
+      </div>
+      <div class="frow">
+        <label class="toggle"><input type="checkbox" id="senior"> 显示偏资深 / 要求 3 年以上经验的岗位</label>
+        <label class="toggle"><input type="checkbox" id="hidedone"> 隐藏已投递</label>
+      </div>
+    </div>
+    <div class="count" id="count"></div>
+    <div class="list" id="list"></div>
+  </section>
+
+  <section id="v-cos" hidden></section>
+
+  <section id="v-applied" hidden>
+    <div class="tbl-wrap"><table>
+      <thead><tr><th style="width:132px">投递时间</th><th>公司 · 岗位</th><th style="width:96px">渠道</th><th style="width:84px">状态</th><th>备注</th></tr></thead>
+      <tbody id="tb-app"></tbody>
+    </table></div>
+  </section>
+
+  <footer>
+    数据源：应届生求职网（上海各专业分类，每次抓最新一页并累积）· 外企官方招聘系统（Workday，搜上海在招岗位，含精确发布日期与经验要求）。
+    发布超过 45 天的岗位自动下架；外企官网撤下的岗位 7 天后下架。匹配度按岗位名与公司行业打分：市场类整体加权，环保 / 仪器 / 检测公司的市场与应用岗最高。
+  </footer>
+</div>
+
+<script>
+const $ = s => document.querySelector(s);
+const state = { track:'', kind:'', days:'', q:'', sort:'score', senior:false, hidedone:false };
+let JOBS = [], COS = null, APPLIED = [], STATUS = null;
+const LS_KEY = 'radar.marked.v1';
+function lsGet(){ try{ return JSON.parse(localStorage.getItem(LS_KEY)||'{}') }catch(e){ return {} } }
+function lsSet(v){ try{ localStorage.setItem(LS_KEY, JSON.stringify(v)) }catch(e){} }
+let MARKED = lsGet();
+const esc = s => String(s??'').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const TRACK = { cross:'专业×市场', market:'市场', env:'环境' };
+const today = () => { const d=new Date(Date.now()+8*3600e3); return d.toISOString().slice(0,10) };
+const daysAgo = s => s ? Math.round((Date.parse(today()) - Date.parse(s))/864e5) : 999;
+
+async function load(){
+  const t = Date.now();
+  const get = async (p, d) => { try{ const r = await fetch(`${p}?t=${t}`, {cache:'no-store'}); if(!r.ok) throw 0; return await r.json() }catch(e){ return d } };
+  const [j, c, a, s] = await Promise.all([get('data/jobs.json',{jobs:[]}), get('data/companies.json',{groups:[]}), get('data/applied.json',{items:[]}), get('data/status.json',null)]);
+  JOBS = j.jobs||[]; COS = c; APPLIED = (a.items||[]).slice().sort((x,y)=>(y.time||'').localeCompare(x.time||'')); STATUS = s;
+  renderHead(); renderJobs(); renderCos(); renderApplied();
+}
+
+function appliedFor(job){
+  const hit = APPLIED.find(a => (a.job_id && a.job_id===job.id) || (a.url && a.url===job.url) || (a.company && a.title && job.company.includes(a.company) && a.title===job.title));
+  if (hit) return { time: hit.time, src:'record' };
+  if (MARKED[job.id]) return { time: MARKED[job.id], src:'local' };
+  return null;
+}
+
+function renderHead(){
+  if (STATUS){
+    $('#checked').textContent = STATUS.checked_at || '—';
+    $('#srcs').innerHTML = Object.entries(STATUS.sources||{}).map(([k,v]) =>
+      `<span class="dot ${v.ok?'':'bad'}"></span>${esc(k)}`).join('');
+    const age = (Date.now() - Date.parse((STATUS.checked_at||'').replace(' ','T')+':00+08:00'))/3600e3;
+    const bad = Object.entries(STATUS.sources||{}).filter(([k,v])=>!v.ok).map(([k])=>k);
+    const msgs = [];
+    if (age > 14) msgs.push(`数据已 ${Math.floor(age)} 小时没有更新，自动任务可能停了。`);
+    if (bad.length) msgs.push(`本次没抓到：${bad.join('、')}（沿用之前的数据）。`);
+    if (msgs.length){ $('#warn').style.display='block'; $('#warn').textContent = msgs.join(' '); }
+  }
+  const live = JOBS.filter(j => j.active!==false);
+  $('#s-all').textContent = live.length;
+  $('#s-new').textContent = live.filter(j => daysAgo(j.first_seen) <= 2).length;
+  $('#s-camp').textContent = live.filter(j => j.kind==='校招').length;
+  $('#s-app').textContent = APPLIED.length + Object.keys(MARKED).filter(id => !APPLIED.some(a=>a.job_id===id)).length;
+  $('#c-jobs').textContent = live.length;
+  $('#c-app').textContent = APPLIED.length || '';
+  $('#c-cos').textContent = (COS?.groups||[]).reduce((n,g)=>n+g.items.length,0);
+}
+
+function isSenior(j){ return (j.reasons||[]).some(r => r==='偏资深' || /要求\d+年\+经验/.test(r)) }
+
+function renderJobs(){
+  const q = state.q.trim().toLowerCase();
+  let rows = JOBS.filter(j => j.active!==false)
+    .filter(j => !state.track || j.track===state.track)
+    .filter(j => !state.kind || j.kind===state.kind)
+    .filter(j => !state.days || daysAgo(j.posted||j.first_seen) <= +state.days)
+    .filter(j => state.senior || !isSenior(j))
+    .filter(j => !q || (j.title+' '+j.company+' '+(j.industry||'')).toLowerCase().includes(q))
+    .filter(j => !state.hidedone || !appliedFor(j));
+  rows.sort(state.sort==='date'
+    ? (a,b) => (b.posted||b.first_seen||'').localeCompare(a.posted||a.first_seen||'') || b.score-a.score
+    : (a,b) => b.score-a.score || (b.posted||'').localeCompare(a.posted||''));
+  $('#count').textContent = `共 ${rows.length} 个岗位`;
+  if (!rows.length){ $('#list').innerHTML = '<div class="empty">没有符合条件的岗位，换个筛选试试</div>'; return; }
+  $('#list').innerHTML = rows.map(j => {
+    const ap = appliedFor(j);
+    const isNew = daysAgo(j.first_seen) <= 2;
+    const reasons = (j.reasons||[]).filter(r => r!=='专业×市场交叉').map(r => `<span class="tag ${/要求|资深/.test(r)?'warnt':''}">${esc(r)}</span>`).join('');
+    const dl = j.deadline ? ` · <span class="dl">截止 ${esc(j.deadline)}</span>` : '';
+    return `<article class="job ${j.track} ${ap?'done':''}">
+      <div class="jtop">
+        <div><a class="jt" href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a>
+          <div class="jc">${esc(j.company)} · ${esc(j.city||'上海')}${j.industry?' · '+esc(j.industry):''}</div></div>
+        <div class="score"><div class="v">${j.score}</div><div class="k">匹配</div></div>
+      </div>
+      <div class="tags">${isNew?'<span class="tag new">新</span>':''}<span class="tag t-${j.track}">${TRACK[j.track]||''}</span><span class="tag kind">${esc(j.kind)}</span>${reasons}</div>
+      <div class="jfoot">
+        <div class="meta">发布 <b>${esc(j.posted||'—')}</b> · 收录 ${esc(j.first_seen||'')}${dl} · ${esc(j.source)}</div>
+        <div class="acts">${ap ? `<span class="applied">✓ 已投 ${esc((ap.time||'').slice(5,16))}</span>${ap.src==='local'?` <button class="btn" data-unmark="${esc(j.id)}">撤销</button>`:''}`
+          : `<button class="btn" data-mark="${esc(j.id)}">标记已投</button>`}
+          <a class="btn" href="${esc(j.url)}" target="_blank" rel="noopener" style="text-decoration:none">打开原文</a></div>
+      </div></article>`;
+  }).join('');
+}
+
+function renderCos(){
+  if (!COS) return;
+  const live = JOBS.filter(j => j.active!==false);
+  $('#v-cos').innerHTML = (COS.groups||[]).map(g => `<div class="group"><h2>${esc(g.title)}</h2><div class="gd">${esc(g.desc)}</div>
+    <div class="cgrid">${g.items.map(c => {
+      const key = c.name.split(/[ （(·]/)[0];
+      const n = live.filter(j => j.company.includes(key)).length;
+      return `<div class="co"><div class="nm">${esc(c.name)}<span class="ind">${esc(c.industry)}</span></div>
+        <div class="why">${esc(c.why)}</div><div class="rl">看这些岗位：${esc(c.roles)}</div>
+        ${n?`<div class="nowjobs">雷达里现有 ${n} 个在招岗位</div>`:''}
+        <div class="lk"><a href="${esc(c.link)}" target="_blank" rel="noopener">${esc(c.link_label)} ↗</a></div></div>`;
+    }).join('')}</div></div>`).join('');
+}
+
+function renderApplied(){
+  const local = Object.entries(MARKED).filter(([id]) => !APPLIED.some(a=>a.job_id===id)).map(([id,time]) => {
+    const j = JOBS.find(x=>x.id===id) || {}; return { time, company:j.company||'', title:j.title||id, channel:'本机标记', status:'已投递', url:j.url };
+  });
+  const all = [...APPLIED, ...local].sort((x,y)=>(y.time||'').localeCompare(x.time||''));
+  const cls = s => /约面|面试|笔试|offer|已读/.test(s||'') ? 'good' : /婉拒|不合适|失效/.test(s||'') ? 'bad' : '';
+  $('#tb-app').innerHTML = all.length ? all.map(a => `<tr><td>${esc(a.time)}</td>
+    <td>${a.url?`<a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.company)} · ${esc(a.title)}</a>`:`${esc(a.company)} · ${esc(a.title)}`}</td>
+    <td>${esc(a.channel)}</td><td><span class="st ${cls(a.status)}">${esc(a.status)}</span></td><td>${esc(a.note||'')}</td></tr>`).join('')
+    : '<tr><td colspan="5" class="empty">还没有投递记录</td></tr>';
+}
+
+document.addEventListener('click', e => {
+  const t = e.target.closest('button'); if (!t) return;
+  if (t.dataset.tab){
+    document.querySelectorAll('.tab').forEach(b => b.classList.toggle('on', b===t));
+    ['jobs','cos','applied'].forEach(k => $('#v-'+k).hidden = (k!==t.dataset.tab));
+    try{ localStorage.setItem('radar.tab', t.dataset.tab) }catch(e){}
+  } else if (t.dataset.f){
+    state[t.dataset.f] = t.dataset.v;
+    document.querySelectorAll(`[data-f="${t.dataset.f}"]`).forEach(b => b.classList.toggle('on', b===t));
+    renderJobs();
+  } else if (t.dataset.mark){
+    const d = new Date(Date.now()+8*3600e3).toISOString().replace('T',' ').slice(0,16);
+    MARKED[t.dataset.mark] = d; lsSet(MARKED); renderHead(); renderJobs(); renderApplied();
+  } else if (t.dataset.unmark){
+    delete MARKED[t.dataset.unmark]; lsSet(MARKED); renderHead(); renderJobs(); renderApplied();
+  } else if (t.id==='reload'){ load(); }
+});
+$('#q').addEventListener('input', e => { state.q = e.target.value; renderJobs(); });
+$('#sort').addEventListener('change', e => { state.sort = e.target.value; renderJobs(); });
+$('#senior').addEventListener('change', e => { state.senior = e.target.checked; renderJobs(); });
+$('#hidedone').addEventListener('change', e => { state.hidedone = e.target.checked; renderJobs(); });
+try{ const tb = localStorage.getItem('radar.tab'); if (tb) document.querySelector(`.tab[data-tab="${tb}"]`)?.click(); }catch(e){}
+load();
+</script>
+</body>
+</html>
