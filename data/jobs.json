@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-04 11:42",
- "count": 53,
+ "updated_at": "2026-12-04 11:48",
+ "count": 52,
  "jobs": [
   {
    "id": "yjs:008153400",
@@ -47,7 +47,7 @@
    ],
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-04",
-   "active": true
+   "active": false
   },
   {
    "id": "yjs:008160127",
@@ -284,7 +284,7 @@
    ],
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-04",
-   "active": true
+   "active": false
   },
   {
    "id": "wd:agilent:4040521",
@@ -307,7 +307,7 @@
    ],
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-04",
-   "active": true
+   "active": false
   },
   {
    "id": "yjs:008160202",
@@ -880,7 +880,7 @@
    ],
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-04",
-   "active": true
+   "active": false
   },
   {
    "id": "yjs:008160828",
@@ -925,7 +925,7 @@
    ],
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-04",
-   "active": true
+   "active": false
   },
   {
    "id": "yjs:008160455",
@@ -988,7 +988,7 @@
    ],
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-04",
-   "active": true
+   "active": false
   },
   {
    "id": "yjs:008158130",
@@ -1030,7 +1030,7 @@
    ],
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-04",
-   "active": true
+   "active": false
   },
   {
    "id": "yjs:008155996",
@@ -1074,7 +1074,7 @@
    ],
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-04",
-   "active": true
+   "active": false
   },
   {
    "id": "wd:3m:R01164548",
@@ -1095,32 +1095,6 @@
    "reasons": [
     "市场/品牌",
     "要求5年+经验"
-   ],
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "active": true
-  },
-  {
-   "id": "wd:agilent:4038712",
-   "title": "Service Solution Sales-KA-Shanghai",
-   "company": "安捷伦 Agilent",
-   "city": "上海",
-   "industry": "分析仪器",
-   "url": "https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/China-Shanghai/Service-Solution-Sales-KA-Shanghai_4038712",
-   "source": "外企官网",
-   "origin": "Workday 官方招聘页",
-   "posted": "2026-11-13",
-   "exp_years": 3,
-   "desc_hint": "",
-   "detail": true,
-   "score": 10,
-   "track": "cross",
-   "kind": "社招",
-   "reasons": [
-    "专业×市场交叉",
-    "销售/客户",
-    "环保类公司",
-    "要求3年+经验"
    ],
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-04",

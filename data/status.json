@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-04 11:42",
+ "checked_at": "2026-12-04 11:48",
  "sources": {
   "应届生求职网": {
    "ok": true,
@@ -8,9 +8,29 @@
   },
   "外企官网": {
    "ok": true,
-   "kept": 31,
-   "errors": []
+   "kept": 3,
+   "errors": [
+    "赛默飞 Thermo Fisher:HTTPError",
+    "安捷伦 Agilent:HTTPError",
+    "安捷伦 Agilent:HTTPError",
+    "环境资源管理 ERM:HTTPError",
+    "环境资源管理 ERM:HTTPError",
+    "沃茨水工业 Watts:HTTPError",
+    "杜邦 DuPont:HTTPError",
+    "3M 中国:HTTPError",
+    "陶氏 Dow:HTTPError",
+    "赢创 Evonik:HTTPError",
+    "科思创 Covestro:HTTPError",
+    "壳牌 Shell:HTTPError",
+    "江森自控 Johnson Controls:HTTPError",
+    "开利 Carrier:HTTPError",
+    "亿滋 Mondelēz:HTTPError",
+    "玛氏 Mars:HTTPError",
+    "可口可乐 Coca-Cola:HTTPError",
+    "金佰利 Kimberly-Clark:HTTPError",
+    "强生 J&J:HTTPError"
+   ]
   }
  },
- "total": 53
+ "total": 52
 }
