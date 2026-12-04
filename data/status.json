@@ -1,22 +1,35 @@
 {
- "checked_at": "2026-12-04 11:51",
+ "checked_at": "2026-12-04 11:55",
  "sources": {
   "应届生求职网": {
    "ok": true,
-   "raw": 60,
-   "errors": [
-    "环境:ReadTimeout",
-    "天文地理:ReadTimeout",
-    "化学化工:ReadTimeout",
-    "市场营销:ReadTimeout",
-    "媒体广告:ReadTimeout"
-   ]
+   "raw": 210,
+   "errors": []
   },
   "外企官网": {
-   "ok": true,
-   "kept": 30,
-   "companies_ok": 18,
-   "errors": []
+   "ok": false,
+   "kept": 6,
+   "companies_ok": 2,
+   "errors": [
+    "赛默飞 Thermo Fisher:HTTP 429",
+    "安捷伦 Agilent:HTTP 429",
+    "安捷伦 Agilent:HTTP 429",
+    "艺康 Ecolab（纳尔科水处理）:HTTP 429",
+    "环境资源管理 ERM:HTTP 429",
+    "环境资源管理 ERM:HTTP 429",
+    "沃茨水工业 Watts:HTTP 429",
+    "杜邦 DuPont:HTTP 429",
+    "3M 中国:HTTP 429",
+    "陶氏 Dow:HTTP 429",
+    "赢创 Evonik:HTTP 429",
+    "科思创 Covestro:HTTP 429",
+    "壳牌 Shell:HTTP 429",
+    "江森自控 Johnson Controls:HTTP 429",
+    "开利 Carrier:HTTP 429",
+    "亿滋 Mondelēz:HTTP 429",
+    "玛氏 Mars:HTTP 429",
+    "可口可乐 Coca-Cola:HTTP 429"
+   ]
   }
  },
  "total": 52

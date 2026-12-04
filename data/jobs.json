@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04 11:51",
+ "updated_at": "2026-12-04 11:55",
  "count": 52,
  "jobs": [
   {
@@ -948,6 +948,26 @@
    "active": true
   },
   {
+   "id": "yjs:008159331",
+   "title": "TapTap广告销售助理",
+   "company": "易玩（上海）网络科技有限公司",
+   "city": "上海广东",
+   "url": "https://www.yingjiesheng.com/job-008-159-331.html",
+   "posted": "2026-12-01",
+   "source": "应届生求职网",
+   "origin": "中国科学技术大学",
+   "cat": "媒体广告",
+   "score": 28,
+   "track": "market",
+   "kind": "社招",
+   "reasons": [
+    "销售/客户"
+   ],
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "active": true
+  },
+  {
    "id": "wd:jj:R-100677",
    "title": "Communication and Public Affairs Intern",
    "company": "强生 J&J",
@@ -965,26 +985,6 @@
    "kind": "实习",
    "reasons": [
     "市场/品牌"
-   ],
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "active": true
-  },
-  {
-   "id": "yjs:008159331",
-   "title": "TapTap广告销售助理",
-   "company": "易玩（上海）网络科技有限公司",
-   "city": "上海广东",
-   "url": "https://www.yingjiesheng.com/job-008-159-331.html",
-   "posted": "2026-12-01",
-   "source": "应届生求职网",
-   "origin": "中国科学技术大学",
-   "cat": "媒体广告",
-   "score": 28,
-   "track": "market",
-   "kind": "社招",
-   "reasons": [
-    "销售/客户"
    ],
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-04",
