@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-04 12:07",
- "count": 52,
+ "updated_at": "2026-12-04 15:00",
+ "count": 53,
  "jobs": [
   {
    "id": "yjs:008153400",
@@ -560,6 +560,29 @@
    "active": true
   },
   {
+   "id": "wd:mdlz:R-183572",
+   "title": "Management Trainee",
+   "company": "亿滋 Mondelēz",
+   "city": "上海",
+   "industry": "快消",
+   "url": "https://mdlz.wd3.myworkdayjobs.com/External/job/Shanghai-China/Management-Trainee_R-183572",
+   "source": "外企官网",
+   "origin": "Workday 官方招聘页",
+   "posted": "2026-12-04",
+   "exp_years": null,
+   "desc_hint": "",
+   "detail": true,
+   "score": 40,
+   "track": "market",
+   "kind": "校招",
+   "reasons": [
+    "管培生"
+   ],
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "active": true
+  },
+  {
    "id": "yjs:008160755",
    "title": "营销策划岗",
    "company": "华润燃气投资(中国)有限公司",
@@ -883,26 +906,6 @@
    "active": true
   },
   {
-   "id": "yjs:008160828",
-   "title": "市场调研实习生(J13200)",
-   "company": "上海上药优品科技有限公司",
-   "city": "上海",
-   "url": "https://www.yingjiesheng.com/job-008-160-828.html",
-   "posted": "2026-12-03",
-   "source": "应届生求职网",
-   "origin": "前程无忧(51JOB)",
-   "cat": "管理",
-   "score": 28,
-   "track": "market",
-   "kind": "实习",
-   "reasons": [
-    "市场/品牌"
-   ],
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "active": true
-  },
-  {
    "id": "wd:jj:R-103998",
    "title": "医美产品数字营销实习生",
    "company": "强生 J&J",
@@ -922,6 +925,26 @@
    "reasons": [
     "市场/品牌",
     "1年经验即可"
+   ],
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "active": true
+  },
+  {
+   "id": "yjs:008160828",
+   "title": "市场调研实习生(J13200)",
+   "company": "上海上药优品科技有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-160-828.html",
+   "posted": "2026-12-03",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "管理",
+   "score": 28,
+   "track": "market",
+   "kind": "实习",
+   "reasons": [
+    "市场/品牌"
    ],
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-04",
@@ -948,26 +971,6 @@
    "active": true
   },
   {
-   "id": "yjs:008159331",
-   "title": "TapTap广告销售助理",
-   "company": "易玩（上海）网络科技有限公司",
-   "city": "上海广东",
-   "url": "https://www.yingjiesheng.com/job-008-159-331.html",
-   "posted": "2026-12-01",
-   "source": "应届生求职网",
-   "origin": "中国科学技术大学",
-   "cat": "媒体广告",
-   "score": 28,
-   "track": "market",
-   "kind": "社招",
-   "reasons": [
-    "销售/客户"
-   ],
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "active": true
-  },
-  {
    "id": "wd:jj:R-100677",
    "title": "Communication and Public Affairs Intern",
    "company": "强生 J&J",
@@ -985,6 +988,26 @@
    "kind": "实习",
    "reasons": [
     "市场/品牌"
+   ],
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "active": true
+  },
+  {
+   "id": "yjs:008159331",
+   "title": "TapTap广告销售助理",
+   "company": "易玩（上海）网络科技有限公司",
+   "city": "上海广东",
+   "url": "https://www.yingjiesheng.com/job-008-159-331.html",
+   "posted": "2026-12-01",
+   "source": "应届生求职网",
+   "origin": "中国科学技术大学",
+   "cat": "媒体广告",
+   "score": 28,
+   "track": "market",
+   "kind": "社招",
+   "reasons": [
+    "销售/客户"
    ],
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-04",
