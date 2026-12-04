@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04 11:48",
+ "updated_at": "2026-12-04 11:51",
  "count": 52,
  "jobs": [
   {
@@ -47,7 +47,7 @@
    ],
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-04",
-   "active": false
+   "active": true
   },
   {
    "id": "yjs:008160127",
@@ -284,7 +284,7 @@
    ],
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-04",
-   "active": false
+   "active": true
   },
   {
    "id": "wd:agilent:4040521",
@@ -307,7 +307,7 @@
    ],
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-04",
-   "active": false
+   "active": true
   },
   {
    "id": "yjs:008160202",
@@ -880,7 +880,7 @@
    ],
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-04",
-   "active": false
+   "active": true
   },
   {
    "id": "yjs:008160828",
@@ -925,7 +925,7 @@
    ],
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-04",
-   "active": false
+   "active": true
   },
   {
    "id": "yjs:008160455",
@@ -937,6 +937,29 @@
    "source": "应届生求职网",
    "origin": "前程无忧(51JOB)",
    "cat": "化学化工",
+   "score": 28,
+   "track": "market",
+   "kind": "实习",
+   "reasons": [
+    "市场/品牌"
+   ],
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "active": true
+  },
+  {
+   "id": "wd:jj:R-100677",
+   "title": "Communication and Public Affairs Intern",
+   "company": "强生 J&J",
+   "city": "上海",
+   "industry": "医疗健康",
+   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Shanghai-China/Communication-and-Public-Affairs-Intern_R-100677",
+   "source": "外企官网",
+   "origin": "Workday 官方招聘页",
+   "posted": "2026-12-01",
+   "deadline": "2026-12-22",
+   "detail": true,
+   "desc_hint": "",
    "score": 28,
    "track": "market",
    "kind": "实习",
@@ -966,29 +989,6 @@
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-04",
    "active": true
-  },
-  {
-   "id": "wd:jj:R-100677",
-   "title": "Communication and Public Affairs Intern",
-   "company": "强生 J&J",
-   "city": "上海",
-   "industry": "医疗健康",
-   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Shanghai-China/Communication-and-Public-Affairs-Intern_R-100677",
-   "source": "外企官网",
-   "origin": "Workday 官方招聘页",
-   "posted": "2026-12-01",
-   "deadline": "2026-12-22",
-   "detail": true,
-   "desc_hint": "",
-   "score": 28,
-   "track": "market",
-   "kind": "实习",
-   "reasons": [
-    "市场/品牌"
-   ],
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "active": false
   },
   {
    "id": "yjs:008158130",
@@ -1030,7 +1030,7 @@
    ],
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-04",
-   "active": false
+   "active": true
   },
   {
    "id": "yjs:008155996",
@@ -1074,7 +1074,7 @@
    ],
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-04",
-   "active": false
+   "active": true
   },
   {
    "id": "wd:3m:R01164548",
