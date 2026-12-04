@@ -196,9 +196,11 @@ def posted_from_text(s):
 
 
 def fetch_workday(old):
-    out, errs, detail_budget = [], [], WD_MAX_DETAIL
+    out, errs, detail_budget, ok_tenants = [], [], WD_MAX_DETAIL, set()
     s = requests.Session()
+    s.headers.update({**UA, 'Accept': 'application/json', 'Content-Type': 'application/json'})
     for ten, wd, site, cname, ind in WORKDAY:
+        s.headers['Referer'] = f'https://{ten}.{wd}.myworkdayjobs.com/{site}'
         base = f'https://{ten}.{wd}.myworkdayjobs.com/wday/cxs/{ten}/{site}'
         got = 0
         try:
@@ -247,9 +249,13 @@ def fetch_workday(old):
                 if (page + 1) * 20 >= d.get('total', 0) or not posts:
                     break
                 time.sleep(0.5)
+            ok_tenants.add(ten)
+        except requests.HTTPError as e:
+            errs.append(f'{cname}:HTTP {e.response.status_code if e.response is not None else ""}')
         except Exception as e:
             errs.append(f'{cname}:{type(e).__name__}')
-    return out, errs
+        time.sleep(0.8)
+    return out, errs, ok_tenants
 
 
 # ---------------------------------------------------------------- 合并
@@ -273,8 +279,9 @@ def main():
 
     yjs, yerr = fetch_yjs()
     status['sources']['应届生求职网'] = {'ok': len(yjs) > 0, 'raw': len(yjs), 'errors': yerr}
-    wd, werr = fetch_workday(old)
-    status['sources']['外企官网'] = {'ok': len(wd) > 0, 'kept': len(wd), 'errors': werr}
+    wd, werr, ok_tenants = fetch_workday(old)
+    status['sources']['外企官网'] = {'ok': len(ok_tenants) >= len({w[0] for w in WORKDAY}) // 2,
+                                 'kept': len(wd), 'companies_ok': len(ok_tenants), 'errors': werr}
 
     seen_now = {}
     for it in yjs:
@@ -302,11 +309,10 @@ def main():
         it['active'] = True
         merged[jid] = it
     # 本次没抓到的旧岗位：外企官网=已下线；应届生=只抓第1页，没出现不代表下线，按发布时间保留
-    wd_ok = status['sources']['外企官网']['ok']
     for jid, it in old.items():
         if jid in merged:
             continue
-        if jid.startswith('wd:') and wd_ok:
+        if jid.startswith('wd:') and jid.split(':')[1] in ok_tenants:
             it['active'] = False
         merged[jid] = it
     cutoff = TODAY - dt.timedelta(days=KEEP_DAYS)
