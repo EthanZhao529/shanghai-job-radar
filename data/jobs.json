@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07 01:15",
+ "updated_at": "2026-12-07 08:00",
  "count": 61,
  "jobs": [
   {
@@ -46,7 +46,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-07",
    "active": true
   },
   {
@@ -260,7 +260,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-07",
    "active": true
   },
   {
@@ -283,7 +283,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-07",
    "active": true
   },
   {
@@ -306,7 +306,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-07",
    "active": true
   },
   {
@@ -622,26 +622,6 @@
    "active": true
   },
   {
-   "id": "yjs:008150779",
-   "title": "管培生-商品管理（上海） (MJ001214)",
-   "company": "高济医药有限公司",
-   "city": "上海",
-   "url": "https://www.yingjiesheng.com/job-008-150-779.html",
-   "posted": "2026-12-04",
-   "source": "应届生求职网",
-   "origin": "前程无忧(51JOB)",
-   "cat": "管理",
-   "score": 40,
-   "track": "market",
-   "kind": "校招",
-   "reasons": [
-    "管培生"
-   ],
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-07",
-   "active": true
-  },
-  {
    "id": "wd:mdlz:R-183572",
    "title": "Management Trainee",
    "company": "亿滋 Mondelēz",
@@ -660,7 +640,27 @@
     "管培生"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-07",
+   "active": true
+  },
+  {
+   "id": "yjs:008150779",
+   "title": "管培生-商品管理（上海） (MJ001214)",
+   "company": "高济医药有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-150-779.html",
+   "posted": "2026-12-04",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "管理",
+   "score": 40,
+   "track": "market",
+   "kind": "校招",
+   "reasons": [
+    "管培生"
+   ],
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "active": true
   },
   {
@@ -1023,7 +1023,7 @@
     "检测/应用"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-07",
    "active": true
   },
   {
@@ -1036,26 +1036,6 @@
    "source": "应届生求职网",
    "origin": "前程无忧(51JOB)",
    "cat": "专业不限",
-   "score": 28,
-   "track": "market",
-   "kind": "实习",
-   "reasons": [
-    "市场/品牌"
-   ],
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-07",
-   "active": true
-  },
-  {
-   "id": "yjs:008160828",
-   "title": "市场调研实习生(J13200)",
-   "company": "上海上药优品科技有限公司",
-   "city": "上海",
-   "url": "https://www.yingjiesheng.com/job-008-160-828.html",
-   "posted": "2026-12-03",
-   "source": "应届生求职网",
-   "origin": "前程无忧(51JOB)",
-   "cat": "管理",
    "score": 28,
    "track": "market",
    "kind": "实习",
@@ -1088,7 +1068,27 @@
     "1年经验即可"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-07",
+   "active": true
+  },
+  {
+   "id": "yjs:008160828",
+   "title": "市场调研实习生(J13200)",
+   "company": "上海上药优品科技有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-160-828.html",
+   "posted": "2026-12-03",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "管理",
+   "score": 28,
+   "track": "market",
+   "kind": "实习",
+   "reasons": [
+    "市场/品牌"
+   ],
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "active": true
   },
   {
@@ -1112,26 +1112,6 @@
    "active": true
   },
   {
-   "id": "yjs:008159331",
-   "title": "TapTap广告销售助理",
-   "company": "易玩（上海）网络科技有限公司",
-   "city": "上海广东",
-   "url": "https://www.yingjiesheng.com/job-008-159-331.html",
-   "posted": "2026-12-01",
-   "source": "应届生求职网",
-   "origin": "中国科学技术大学",
-   "cat": "媒体广告",
-   "score": 28,
-   "track": "market",
-   "kind": "社招",
-   "reasons": [
-    "销售/客户"
-   ],
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-07",
-   "active": true
-  },
-  {
    "id": "wd:jj:R-100677",
    "title": "Communication and Public Affairs Intern",
    "company": "强生 J&J",
@@ -1151,7 +1131,27 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-07",
+   "active": true
+  },
+  {
+   "id": "yjs:008159331",
+   "title": "TapTap广告销售助理",
+   "company": "易玩（上海）网络科技有限公司",
+   "city": "上海广东",
+   "url": "https://www.yingjiesheng.com/job-008-159-331.html",
+   "posted": "2026-12-01",
+   "source": "应届生求职网",
+   "origin": "中国科学技术大学",
+   "cat": "媒体广告",
+   "score": 28,
+   "track": "market",
+   "kind": "社招",
+   "reasons": [
+    "销售/客户"
+   ],
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "active": true
   },
   {
@@ -1173,7 +1173,7 @@
     "商务/产品"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-07",
    "active": true
   },
   {
@@ -1186,9 +1186,8 @@
    "source": "外企官网",
    "origin": "Workday 官方招聘页",
    "posted": "2026-12-04",
-   "exp_years": null,
-   "desc_hint": "",
    "detail": true,
+   "desc_hint": "",
    "score": 25,
    "track": "env",
    "kind": "社招",
@@ -1196,7 +1195,7 @@
     "检测/应用"
    ],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-07",
    "active": true
   },
   {
@@ -1231,8 +1230,8 @@
    "posted": "2026-12-04",
    "deadline": "2027-03-31",
    "exp_years": 4,
-   "desc_hint": "master",
    "detail": true,
+   "desc_hint": "master",
    "score": 22,
    "track": "env",
    "kind": "实习",
@@ -1242,7 +1241,7 @@
     "要求4年+经验"
    ],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-07",
    "active": true
   },
   {
@@ -1266,7 +1265,7 @@
     "要求5年+经验"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-07",
    "active": true
   },
   {
@@ -1290,7 +1289,7 @@
     "要求5年+经验"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-07",
    "active": true
   }
  ]
