@@ -1,7 +1,28 @@
 {
- "updated_at": "2026-12-08 15:00",
- "count": 66,
+ "updated_at": "2026-12-08 23:40",
+ "count": 80,
  "jobs": [
+  {
+   "id": "yjs:008163559",
+   "title": "医疗器械营销管培生",
+   "company": "归创通桥医疗科技股份有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-163-559.html",
+   "posted": "2026-12-08",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "市场营销",
+   "score": 78,
+   "track": "market",
+   "kind": "校招",
+   "reasons": [
+    "市场/品牌",
+    "管培生"
+   ],
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "active": true
+  },
   {
    "id": "yjs:008153400",
    "title": "环境采样员",
@@ -200,6 +221,27 @@
    "active": true
   },
   {
+   "id": "yjs:008163138",
+   "title": "商务管培生-27届",
+   "company": "上海寻梦信息技术有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-163-138.html",
+   "posted": "2026-12-08",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "专业不限",
+   "score": 58,
+   "track": "market",
+   "kind": "校招",
+   "reasons": [
+    "商务/产品",
+    "管培生"
+   ],
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "active": true
+  },
+  {
    "id": "yjs:008144067",
    "title": "2027届销售管理培训生",
    "company": "迈大食品（上海）有限公司",
@@ -217,6 +259,27 @@
     "管培生"
    ],
    "first_seen": "2026-12-04",
+   "last_seen": "2026-12-08",
+   "active": true
+  },
+  {
+   "id": "yjs:008162703",
+   "title": "新媒体运营",
+   "company": "上海圩宛企业管理有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-162-703.html",
+   "posted": "2026-12-08",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "管理",
+   "score": 55,
+   "track": "market",
+   "kind": "社招",
+   "reasons": [
+    "市场/品牌",
+    "运营/内容"
+   ],
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "active": true
   },
@@ -311,6 +374,28 @@
    "active": true
   },
   {
+   "id": "yjs:008163337",
+   "title": "国内销售|国际销售|技术支持|发酵管培生|制剂管培生",
+   "company": "华朴生命科技有限公司",
+   "city": "上海江苏",
+   "url": "https://www.yingjiesheng.com/job-008-163-337.html",
+   "posted": "2026-12-08",
+   "source": "应届生求职网",
+   "origin": "西北农林科技大学食品科学与工程学院",
+   "cat": "市场营销",
+   "score": 53,
+   "track": "cross",
+   "kind": "校招",
+   "reasons": [
+    "专业×市场交叉",
+    "销售/客户",
+    "检测/应用"
+   ],
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "active": true
+  },
+  {
    "id": "yjs:008162280",
    "title": "新媒体运营实习生",
    "company": "上海国尚传家信息服务有限公司",
@@ -328,6 +413,27 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
+   "active": true
+  },
+  {
+   "id": "yjs:008161687",
+   "title": "资产运营岗实习生（品牌推介方向）",
+   "company": "上海中艺抽纱有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-161-687.html",
+   "posted": "2026-12-04",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "媒体广告",
+   "score": 51,
+   "track": "market",
+   "kind": "实习",
+   "reasons": [
+    "市场/品牌",
+    "运营/内容"
+   ],
+   "first_seen": "2026-12-04",
    "last_seen": "2026-12-08",
    "active": true
   },
@@ -478,6 +584,86 @@
    ],
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-04",
+   "active": true
+  },
+  {
+   "id": "yjs:008163320",
+   "title": "市场营销",
+   "company": "泰康之家湘园（长沙）养老服务有限公司",
+   "city": "全国",
+   "url": "https://www.yingjiesheng.com/job-008-163-320.html",
+   "posted": "2026-12-08",
+   "source": "应届生求职网",
+   "origin": "湖南师范大学",
+   "cat": "市场营销",
+   "score": 48,
+   "track": "market",
+   "kind": "社招",
+   "reasons": [
+    "市场/品牌"
+   ],
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "active": true
+  },
+  {
+   "id": "yjs:008163444",
+   "title": "管培生（2027届）",
+   "company": "国动网络通信集团股份有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-163-444.html",
+   "posted": "2026-12-08",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "市场营销",
+   "score": 48,
+   "track": "market",
+   "kind": "校招",
+   "reasons": [
+    "管培生"
+   ],
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "active": true
+  },
+  {
+   "id": "yjs:008163265",
+   "title": "市场专员",
+   "company": "锋泾（中国）建材集团有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-163-265.html",
+   "posted": "2026-12-08",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "市场营销",
+   "score": 48,
+   "track": "market",
+   "kind": "社招",
+   "reasons": [
+    "市场/品牌"
+   ],
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "active": true
+  },
+  {
+   "id": "yjs:008162840",
+   "title": "品牌宣传专员",
+   "company": "北京极光星通科技有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-162-840.html",
+   "posted": "2026-12-08",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "媒体广告",
+   "score": 48,
+   "track": "market",
+   "kind": "社招",
+   "reasons": [
+    "市场/品牌"
+   ],
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
    "active": true
   },
   {
@@ -664,27 +850,6 @@
    "active": true
   },
   {
-   "id": "yjs:008161687",
-   "title": "资产运营岗实习生（品牌推介方向）",
-   "company": "上海中艺抽纱有限公司",
-   "city": "上海",
-   "url": "https://www.yingjiesheng.com/job-008-161-687.html",
-   "posted": "2026-12-04",
-   "source": "应届生求职网",
-   "origin": "前程无忧(51JOB)",
-   "cat": "管理",
-   "score": 43,
-   "track": "market",
-   "kind": "实习",
-   "reasons": [
-    "市场/品牌",
-    "运营/内容"
-   ],
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-08",
-   "active": true
-  },
-  {
    "id": "yjs:008160184",
    "title": "制剂销售储备",
    "company": "南通江山农药化工股份有限公司",
@@ -701,6 +866,46 @@
     "销售/客户"
    ],
    "first_seen": "2026-12-04",
+   "last_seen": "2026-12-08",
+   "active": true
+  },
+  {
+   "id": "yjs:008163001",
+   "title": "应届生岗位（运营培训生）",
+   "company": "苏尔寿化工（上海）有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-163-001.html",
+   "posted": "2026-12-08",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "化学化工",
+   "score": 40,
+   "track": "market",
+   "kind": "校招",
+   "reasons": [
+    "运营/内容"
+   ],
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "active": true
+  },
+  {
+   "id": "yjs:008163182",
+   "title": "仓储中心管培生",
+   "company": "上海煜谦贸易有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-163-182.html",
+   "posted": "2026-12-08",
+   "source": "应届生求职网",
+   "origin": "安徽省大中专毕业生就业指导中心",
+   "cat": "专业不限",
+   "score": 40,
+   "track": "market",
+   "kind": "校招",
+   "reasons": [
+    "管培生"
+   ],
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "active": true
   },
@@ -783,6 +988,46 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-04",
+   "last_seen": "2026-12-08",
+   "active": true
+  },
+  {
+   "id": "yjs:008163505",
+   "title": "市场推广实习生",
+   "company": "上海德必文化创意产业发展（集团）股份有限公司",
+   "city": "徐州-鼓楼区",
+   "url": "https://www.yingjiesheng.com/job-008-163-505.html",
+   "posted": "2026-12-08",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "媒体广告",
+   "score": 36,
+   "track": "market",
+   "kind": "实习",
+   "reasons": [
+    "市场/品牌"
+   ],
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "active": true
+  },
+  {
+   "id": "yjs:008163379",
+   "title": "营销实习生",
+   "company": "张家港市永联实业集团有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-163-379.html",
+   "posted": "2026-12-08",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "市场营销",
+   "score": 36,
+   "track": "market",
+   "kind": "实习",
+   "reasons": [
+    "市场/品牌"
+   ],
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "active": true
   },
@@ -1007,6 +1252,26 @@
    "active": true
   },
   {
+   "id": "yjs:008162833",
+   "title": "27届大客户销售（TOB端）",
+   "company": "牧原食品集团股份有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-162-833.html",
+   "posted": "2026-12-08",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "专业不限",
+   "score": 35,
+   "track": "market",
+   "kind": "校招",
+   "reasons": [
+    "销售/客户"
+   ],
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "active": true
+  },
+  {
    "id": "yjs:008161723",
    "title": "销售工程师（应届生）",
    "company": "上海福柯斯智能科技有限公司",
@@ -1106,6 +1371,26 @@
     "检测/应用"
    ],
    "first_seen": "2026-12-04",
+   "last_seen": "2026-12-08",
+   "active": true
+  },
+  {
+   "id": "yjs:008162854",
+   "title": "物业实习生（环境方向）",
+   "company": "润欣商业投资（深圳）有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-162-854.html",
+   "posted": "2026-12-08",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "专业不限",
+   "score": 28,
+   "track": "env",
+   "kind": "实习",
+   "reasons": [
+    "环境/水/碳"
+   ],
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "active": true
   },
