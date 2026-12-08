@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07 16:33",
+ "updated_at": "2026-12-08 08:00",
  "count": 62,
  "jobs": [
   {
@@ -46,7 +46,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "active": true
   },
   {
@@ -260,7 +260,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "active": true
   },
   {
@@ -283,7 +283,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "active": true
   },
   {
@@ -306,7 +306,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "active": true
   },
   {
@@ -663,6 +663,29 @@
    "active": true
   },
   {
+   "id": "wd:mdlz:R-183650",
+   "title": "Management Trainee",
+   "company": "亿滋 Mondelēz",
+   "city": "上海",
+   "industry": "快消",
+   "url": "https://mdlz.wd3.myworkdayjobs.com/External/job/Shanghai-China/Management-Trainee_R-183650",
+   "source": "外企官网",
+   "origin": "Workday 官方招聘页",
+   "posted": "2026-12-04",
+   "exp_years": null,
+   "desc_hint": "",
+   "detail": true,
+   "score": 40,
+   "track": "market",
+   "kind": "校招",
+   "reasons": [
+    "管培生"
+   ],
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "active": true
+  },
+  {
    "id": "yjs:008150779",
    "title": "管培生-商品管理（上海） (MJ001214)",
    "company": "高济医药有限公司",
@@ -672,28 +695,6 @@
    "source": "应届生求职网",
    "origin": "前程无忧(51JOB)",
    "cat": "管理",
-   "score": 40,
-   "track": "market",
-   "kind": "校招",
-   "reasons": [
-    "管培生"
-   ],
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-07",
-   "active": true
-  },
-  {
-   "id": "wd:mdlz:R-183572",
-   "title": "Management Trainee",
-   "company": "亿滋 Mondelēz",
-   "city": "上海",
-   "industry": "快消",
-   "url": "https://mdlz.wd3.myworkdayjobs.com/External/job/Shanghai-China/Management-Trainee_R-183572",
-   "source": "外企官网",
-   "origin": "Workday 官方招聘页",
-   "posted": "2026-12-04",
-   "detail": true,
-   "desc_hint": "",
    "score": 40,
    "track": "market",
    "kind": "校招",
@@ -1044,7 +1045,7 @@
     "检测/应用"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "active": true
   },
   {
@@ -1057,26 +1058,6 @@
    "source": "应届生求职网",
    "origin": "前程无忧(51JOB)",
    "cat": "专业不限",
-   "score": 28,
-   "track": "market",
-   "kind": "实习",
-   "reasons": [
-    "市场/品牌"
-   ],
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-07",
-   "active": true
-  },
-  {
-   "id": "yjs:008160828",
-   "title": "市场调研实习生(J13200)",
-   "company": "上海上药优品科技有限公司",
-   "city": "上海",
-   "url": "https://www.yingjiesheng.com/job-008-160-828.html",
-   "posted": "2026-12-03",
-   "source": "应届生求职网",
-   "origin": "前程无忧(51JOB)",
-   "cat": "管理",
    "score": 28,
    "track": "market",
    "kind": "实习",
@@ -1107,6 +1088,26 @@
    "reasons": [
     "市场/品牌",
     "1年经验即可"
+   ],
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-08",
+   "active": true
+  },
+  {
+   "id": "yjs:008160828",
+   "title": "市场调研实习生(J13200)",
+   "company": "上海上药优品科技有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-160-828.html",
+   "posted": "2026-12-03",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "管理",
+   "score": 28,
+   "track": "market",
+   "kind": "实习",
+   "reasons": [
+    "市场/品牌"
    ],
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-07",
@@ -1173,7 +1174,7 @@
    ],
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-07",
-   "active": true
+   "active": false
   },
   {
    "id": "wd:mdlz:R-181511",
@@ -1194,7 +1195,7 @@
     "商务/产品"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "active": true
   },
   {
@@ -1216,7 +1217,7 @@
     "检测/应用"
    ],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "active": true
   },
   {
@@ -1262,7 +1263,7 @@
     "要求4年+经验"
    ],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "active": true
   },
   {
@@ -1286,7 +1287,7 @@
     "要求5年+经验"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "active": true
   },
   {
@@ -1310,7 +1311,7 @@
     "要求5年+经验"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "active": true
   }
  ]
