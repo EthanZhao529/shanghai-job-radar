@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08 10:18",
+ "updated_at": "2026-12-08 15:00",
  "count": 66,
  "jobs": [
   {
@@ -241,17 +241,18 @@
    "active": true
   },
   {
-   "id": "wd:ecolab:R00311619",
+   "id": "wd:ecolab:R00311618",
    "title": "Wastewater Process Engineer",
    "company": "艺康 Ecolab（纳尔科水处理）",
    "city": "上海",
    "industry": "水处理",
-   "url": "https://ecolab.wd1.myworkdayjobs.com/Ecolab_External/job/CHN---Shanghai---Shanghai/Wastewater-Process-Engineer_R00311619",
+   "url": "https://ecolab.wd1.myworkdayjobs.com/Ecolab_External/job/CHN---Shanghai---Shanghai/Wastewater-Process-Engineer_R00311618",
    "source": "外企官网",
    "origin": "Workday 官方招聘页",
    "posted": "2026-12-01",
-   "detail": true,
+   "exp_years": null,
    "desc_hint": "",
+   "detail": true,
    "score": 55,
    "track": "env",
    "kind": "社招",
@@ -259,7 +260,7 @@
     "环境/水/碳",
     "环保类公司"
    ],
-   "first_seen": "2026-12-04",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "active": true
   },
@@ -704,6 +705,28 @@
    "active": true
   },
   {
+   "id": "wd:mdlz:R-183650",
+   "title": "Management Trainee",
+   "company": "亿滋 Mondelēz",
+   "city": "上海",
+   "industry": "快消",
+   "url": "https://mdlz.wd3.myworkdayjobs.com/External/job/Shanghai-China/Management-Trainee_R-183650",
+   "source": "外企官网",
+   "origin": "Workday 官方招聘页",
+   "posted": "2026-12-04",
+   "detail": true,
+   "desc_hint": "",
+   "score": 40,
+   "track": "market",
+   "kind": "校招",
+   "reasons": [
+    "管培生"
+   ],
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "active": true
+  },
+  {
    "id": "yjs:008150779",
    "title": "管培生-商品管理（上海） (MJ001214)",
    "company": "高济医药有限公司",
@@ -720,29 +743,6 @@
     "管培生"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-08",
-   "active": true
-  },
-  {
-   "id": "wd:mdlz:R-183650",
-   "title": "Management Trainee",
-   "company": "亿滋 Mondelēz",
-   "city": "上海",
-   "industry": "快消",
-   "url": "https://mdlz.wd3.myworkdayjobs.com/External/job/Shanghai-China/Management-Trainee_R-183650",
-   "source": "外企官网",
-   "origin": "Workday 官方招聘页",
-   "posted": "2026-12-04",
-   "exp_years": null,
-   "desc_hint": "",
-   "detail": true,
-   "score": 40,
-   "track": "market",
-   "kind": "校招",
-   "reasons": [
-    "管培生"
-   ],
-   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "active": true
   },
