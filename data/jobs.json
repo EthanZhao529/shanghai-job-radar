@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09 08:00",
+ "updated_at": "2026-12-09 15:00",
  "count": 80,
  "jobs": [
   {
@@ -324,7 +324,7 @@
    ],
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-09",
-   "active": true
+   "active": false
   },
   {
    "id": "wd:thermofisher:R-01377230",
@@ -878,9 +878,8 @@
    "source": "外企官网",
    "origin": "Workday 官方招聘页",
    "posted": "2026-12-08",
-   "exp_years": null,
-   "desc_hint": "",
    "detail": true,
+   "desc_hint": "",
    "score": 40,
    "track": "market",
    "kind": "校招",
