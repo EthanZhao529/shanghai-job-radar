@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-09 15:00",
- "count": 80,
+ "updated_at": "2026-12-09 19:41",
+ "count": 88,
  "jobs": [
   {
    "id": "yjs:008163559",
@@ -20,7 +20,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -42,7 +42,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -158,6 +158,27 @@
    "active": true
   },
   {
+   "id": "yjs:008164077",
+   "title": "技术助理（水处理方向）",
+   "company": "上海祁立环保设备有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-164-077.html",
+   "posted": "2026-12-09",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "环境",
+   "score": 63,
+   "track": "env",
+   "kind": "社招",
+   "reasons": [
+    "环境/水/碳",
+    "环保类公司"
+   ],
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "active": true
+  },
+  {
    "id": "yjs:008159795",
    "title": "检测管培生",
    "company": "上海微谱检测科技集团股份有限公司",
@@ -175,7 +196,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -196,7 +217,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -217,7 +238,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -238,7 +259,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -259,7 +280,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -280,7 +301,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -391,7 +412,7 @@
     "检测/应用"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -412,7 +433,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -433,7 +454,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -454,7 +475,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -479,6 +500,27 @@
    "active": true
   },
   {
+   "id": "yjs:008163623",
+   "title": "肉制品销售管培学员",
+   "company": "河南双汇投资发展股份有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-163-623.html",
+   "posted": "2026-12-09",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "管理",
+   "score": 50,
+   "track": "market",
+   "kind": "校招",
+   "reasons": [
+    "销售/客户",
+    "管培生"
+   ],
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "active": true
+  },
+  {
    "id": "yjs:008162342",
    "title": "销售管理培训生",
    "company": "上海百事可乐饮料有限公司",
@@ -496,7 +538,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -517,7 +559,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -586,6 +628,26 @@
    "active": true
   },
   {
+   "id": "yjs:008164391",
+   "title": "给排水工程师",
+   "company": "中国建材国际工程集团有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-164-391.html",
+   "posted": "2026-12-09",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "环境",
+   "score": 48,
+   "track": "env",
+   "kind": "社招",
+   "reasons": [
+    "环境/水/碳"
+   ],
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "active": true
+  },
+  {
    "id": "yjs:008163320",
    "title": "市场营销",
    "company": "泰康之家湘园（长沙）养老服务有限公司",
@@ -602,7 +664,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -622,7 +684,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -642,7 +704,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -662,7 +724,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -682,7 +744,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -702,7 +764,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -722,7 +784,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -742,7 +804,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -803,7 +865,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -824,7 +886,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -845,7 +907,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -869,22 +931,60 @@
    "active": true
   },
   {
-   "id": "wd:mdlz:R-184060",
-   "title": "Management Trainee",
-   "company": "亿滋 Mondelēz",
+   "id": "yjs:008164390",
+   "title": "管培生",
+   "company": "上海投资咨询集团有限公司",
    "city": "上海",
-   "industry": "快消",
-   "url": "https://mdlz.wd3.myworkdayjobs.com/External/job/Shanghai-China/Management-Trainee_R-184060",
-   "source": "外企官网",
-   "origin": "Workday 官方招聘页",
-   "posted": "2026-12-08",
-   "detail": true,
-   "desc_hint": "",
+   "url": "https://www.yingjiesheng.com/job-008-164-390.html",
+   "posted": "2026-12-09",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "环境",
    "score": 40,
    "track": "market",
    "kind": "校招",
    "reasons": [
     "管培生"
+   ],
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "active": true
+  },
+  {
+   "id": "yjs:008164239",
+   "title": "技术支持储备生（硕士）(J11415)",
+   "company": "上海回天新材料有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-164-239.html",
+   "posted": "2026-12-09",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "市场营销",
+   "score": 40,
+   "track": "env",
+   "kind": "校招",
+   "reasons": [
+    "检测/应用"
+   ],
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "active": true
+  },
+  {
+   "id": "yjs:008164232",
+   "title": "软件推广",
+   "company": "半边街（上海）科技有限责任公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-164-232.html",
+   "posted": "2026-12-09",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "专业不限",
+   "score": 40,
+   "track": "market",
+   "kind": "社招",
+   "reasons": [
+    "市场/品牌"
    ],
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-09",
@@ -907,7 +1007,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -927,7 +1027,29 @@
     "管培生"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
+   "active": true
+  },
+  {
+   "id": "wd:mdlz:R-184060",
+   "title": "Management Trainee",
+   "company": "亿滋 Mondelēz",
+   "city": "上海",
+   "industry": "快消",
+   "url": "https://mdlz.wd3.myworkdayjobs.com/External/job/Shanghai-China/Management-Trainee_R-184060",
+   "source": "外企官网",
+   "origin": "Workday 官方招聘页",
+   "posted": "2026-12-08",
+   "detail": true,
+   "desc_hint": "",
+   "score": 40,
+   "track": "market",
+   "kind": "校招",
+   "reasons": [
+    "管培生"
+   ],
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -987,7 +1109,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -1007,7 +1129,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -1027,7 +1149,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -1047,7 +1169,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -1067,7 +1189,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -1107,7 +1229,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -1267,7 +1389,7 @@
     "销售/客户"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -1287,7 +1409,7 @@
     "销售/客户"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -1307,7 +1429,7 @@
     "销售/客户"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -1332,6 +1454,26 @@
    "active": true
   },
   {
+   "id": "yjs:008164303",
+   "title": "安全监测岗（省属国企）",
+   "company": "前锦网络信息技术（上海）有限公司CQCP直通车项目组",
+   "city": "巴中-南江县",
+   "url": "https://www.yingjiesheng.com/job-008-164-303.html",
+   "posted": "2026-12-09",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "天文地理",
+   "score": 33,
+   "track": "env",
+   "kind": "社招",
+   "reasons": [
+    "检测/应用"
+   ],
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "active": true
+  },
+  {
    "id": "yjs:008161156",
    "title": "海外独立站/社媒运营助理",
    "company": "奇屿商贸（上海）有限公司",
@@ -1348,7 +1490,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -1374,6 +1516,26 @@
    "active": true
   },
   {
+   "id": "yjs:008163586",
+   "title": "内贸销售",
+   "company": "上海钰康生物科技有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-163-586.html",
+   "posted": "2026-12-08",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "市场营销",
+   "score": 28,
+   "track": "market",
+   "kind": "社招",
+   "reasons": [
+    "销售/客户"
+   ],
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "active": true
+  },
+  {
    "id": "yjs:008162854",
    "title": "物业实习生（环境方向）",
    "company": "润欣商业投资（深圳）有限公司",
@@ -1390,7 +1552,7 @@
     "环境/水/碳"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -1410,7 +1572,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -1495,7 +1657,7 @@
     "销售/客户"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -1560,7 +1722,7 @@
     "新能源/节能"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
