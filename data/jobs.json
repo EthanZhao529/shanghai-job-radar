@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08 23:40",
+ "updated_at": "2026-12-09 08:00",
  "count": 80,
  "jobs": [
   {
@@ -67,7 +67,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -313,9 +313,8 @@
    "source": "外企官网",
    "origin": "Workday 官方招聘页",
    "posted": "2026-12-01",
-   "exp_years": null,
-   "desc_hint": "",
    "detail": true,
+   "desc_hint": "",
    "score": 55,
    "track": "env",
    "kind": "社招",
@@ -324,7 +323,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -347,7 +346,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -370,7 +369,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -870,6 +869,29 @@
    "active": true
   },
   {
+   "id": "wd:mdlz:R-184060",
+   "title": "Management Trainee",
+   "company": "亿滋 Mondelēz",
+   "city": "上海",
+   "industry": "快消",
+   "url": "https://mdlz.wd3.myworkdayjobs.com/External/job/Shanghai-China/Management-Trainee_R-184060",
+   "source": "外企官网",
+   "origin": "Workday 官方招聘页",
+   "posted": "2026-12-08",
+   "exp_years": null,
+   "desc_hint": "",
+   "detail": true,
+   "score": 40,
+   "track": "market",
+   "kind": "校招",
+   "reasons": [
+    "管培生"
+   ],
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "active": true
+  },
+  {
    "id": "yjs:008163001",
    "title": "应届生岗位（运营培训生）",
    "company": "苏尔寿化工（上海）有限公司",
@@ -899,28 +921,6 @@
    "source": "应届生求职网",
    "origin": "安徽省大中专毕业生就业指导中心",
    "cat": "专业不限",
-   "score": 40,
-   "track": "market",
-   "kind": "校招",
-   "reasons": [
-    "管培生"
-   ],
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
-   "active": true
-  },
-  {
-   "id": "wd:mdlz:R-183650",
-   "title": "Management Trainee",
-   "company": "亿滋 Mondelēz",
-   "city": "上海",
-   "industry": "快消",
-   "url": "https://mdlz.wd3.myworkdayjobs.com/External/job/Shanghai-China/Management-Trainee_R-183650",
-   "source": "外企官网",
-   "origin": "Workday 官方招聘页",
-   "posted": "2026-12-04",
-   "detail": true,
-   "desc_hint": "",
    "score": 40,
    "track": "market",
    "kind": "校招",
@@ -1371,7 +1371,7 @@
     "检测/应用"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -1436,7 +1436,7 @@
     "1年经验即可"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -1541,7 +1541,7 @@
     "商务/产品"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -1583,7 +1583,7 @@
     "检测/应用"
    ],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -1629,7 +1629,7 @@
     "要求4年+经验"
    ],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -1653,7 +1653,7 @@
     "要求5年+经验"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
@@ -1677,7 +1677,7 @@
     "要求5年+经验"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "active": true
   }
  ]
