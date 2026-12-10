@@ -1,16 +1,12 @@
 {
- "checked_at": "2026-12-10 15:00",
+ "checked_at": "2026-12-11 03:52",
  "sources": {
   "应届生求职网": {
    "ok": true,
-   "checked_at": "2026-12-10 11:19",
-   "last_ok": "2026-12-10 11:19",
-   "raw": 120,
-   "errors": [
-    "环境:ReadTimeout",
-    "天文地理:ReadTimeout",
-    "化学化工:ReadTimeout"
-   ]
+   "checked_at": "2026-12-11 03:52",
+   "last_ok": "2026-12-11 03:52",
+   "raw": 210,
+   "errors": []
   },
   "外企官网": {
    "ok": true,
@@ -21,5 +17,5 @@
    "errors": []
   }
  },
- "total": 89
+ "total": 97
 }
