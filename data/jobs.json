@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-11 08:00",
- "count": 97,
+ "updated_at": "2026-12-11 15:00",
+ "count": 98,
  "jobs": [
   {
    "id": "yjs:008163559",
@@ -1012,6 +1012,52 @@
    "active": true
   },
   {
+   "id": "wd:dupont:251144W",
+   "title": "Healthcare Solutions Regional Marketing APAC",
+   "company": "杜邦 DuPont",
+   "city": "上海",
+   "industry": "材料",
+   "url": "https://dupont.wd5.myworkdayjobs.com/Jobs/job/AP-CN-Shanghai-Zhangjiang-Cailun/Healthcare-Solutions-Regional-Marketing-APAC_251144W",
+   "source": "外企官网",
+   "origin": "Workday 官方招聘页",
+   "posted": "2026-12-11",
+   "exp_years": null,
+   "desc_hint": "",
+   "detail": true,
+   "score": 40,
+   "track": "market",
+   "kind": "社招",
+   "reasons": [
+    "市场/品牌"
+   ],
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "active": true
+  },
+  {
+   "id": "wd:mdlz:R-183968",
+   "title": "Management Trainee",
+   "company": "亿滋 Mondelēz",
+   "city": "上海",
+   "industry": "快消",
+   "url": "https://mdlz.wd3.myworkdayjobs.com/External/job/Shanghai-China/Management-Trainee_R-183968",
+   "source": "外企官网",
+   "origin": "Workday 官方招聘页",
+   "posted": "2026-12-11",
+   "exp_years": null,
+   "desc_hint": "",
+   "detail": true,
+   "score": 40,
+   "track": "market",
+   "kind": "校招",
+   "reasons": [
+    "管培生"
+   ],
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "active": true
+  },
+  {
    "id": "yjs:008122079",
    "title": "管理培训生",
    "company": "伍尔特（中国）投资有限公司",
@@ -1130,28 +1176,6 @@
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-09",
    "active": true
-  },
-  {
-   "id": "wd:mdlz:R-184060",
-   "title": "Management Trainee",
-   "company": "亿滋 Mondelēz",
-   "city": "上海",
-   "industry": "快消",
-   "url": "https://mdlz.wd3.myworkdayjobs.com/External/job/Shanghai-China/Management-Trainee_R-184060",
-   "source": "外企官网",
-   "origin": "Workday 官方招聘页",
-   "posted": "2026-12-08",
-   "detail": true,
-   "desc_hint": "",
-   "score": 40,
-   "track": "market",
-   "kind": "校招",
-   "reasons": [
-    "管培生"
-   ],
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
-   "active": false
   },
   {
    "id": "yjs:008150779",
