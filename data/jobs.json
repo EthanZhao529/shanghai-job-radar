@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-11 15:00",
- "count": 98,
+ "updated_at": "2026-12-11 23:23",
+ "count": 102,
  "jobs": [
   {
    "id": "yjs:008163559",
@@ -1012,6 +1012,26 @@
    "active": true
   },
   {
+   "id": "yjs:008165522",
+   "title": "总裁办管培生",
+   "company": "科济生物医药（上海）有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-165-522.html",
+   "posted": "2026-12-11",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "管理",
+   "score": 40,
+   "track": "market",
+   "kind": "校招",
+   "reasons": [
+    "管培生"
+   ],
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "active": true
+  },
+  {
    "id": "wd:dupont:251144W",
    "title": "Healthcare Solutions Regional Marketing APAC",
    "company": "杜邦 DuPont",
@@ -1254,6 +1274,26 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-04",
+   "last_seen": "2026-12-11",
+   "active": true
+  },
+  {
+   "id": "yjs:008165325",
+   "title": "Marketing Intern - Stone Island",
+   "company": "盟可睐（上海）商贸有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-165-325.html",
+   "posted": "2026-12-11",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "市场营销",
+   "score": 36,
+   "track": "market",
+   "kind": "实习",
+   "reasons": [
+    "市场/品牌"
+   ],
+   "first_seen": "2026-12-11",
    "last_seen": "2026-12-11",
    "active": true
   },
@@ -1616,6 +1656,46 @@
    ],
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-08",
+   "active": true
+  },
+  {
+   "id": "yjs:008165537",
+   "title": "技术支持工程师(J10023)",
+   "company": "上海司南导航技术股份有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-165-537.html",
+   "posted": "2026-12-11",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "天文地理",
+   "score": 33,
+   "track": "env",
+   "kind": "社招",
+   "reasons": [
+    "检测/应用"
+   ],
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "active": true
+  },
+  {
+   "id": "yjs:008165601",
+   "title": "检测员",
+   "company": "上海华谊集团技术研究院",
+   "city": "临沂",
+   "url": "https://www.yingjiesheng.com/job-008-165-601.html",
+   "posted": "2026-12-11",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "化学化工",
+   "score": 33,
+   "track": "env",
+   "kind": "社招",
+   "reasons": [
+    "检测/应用"
+   ],
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
    "active": true
   },
   {
