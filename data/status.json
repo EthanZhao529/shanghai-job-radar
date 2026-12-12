@@ -1,12 +1,14 @@
 {
- "checked_at": "2026-12-11 23:23",
+ "checked_at": "2026-12-12 22:55",
  "sources": {
   "应届生求职网": {
    "ok": true,
-   "checked_at": "2026-12-11 23:23",
-   "last_ok": "2026-12-11 23:23",
-   "raw": 210,
-   "errors": []
+   "checked_at": "2026-12-12 22:55",
+   "last_ok": "2026-12-12 22:55",
+   "raw": 180,
+   "errors": [
+    "环境:ConnectionError"
+   ]
   },
   "外企官网": {
    "ok": true,
