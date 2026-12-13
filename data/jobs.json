@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12 22:55",
+ "updated_at": "2026-12-13 08:00",
  "count": 102,
  "jobs": [
   {
@@ -67,7 +67,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-13",
    "active": true
   },
   {
@@ -408,7 +408,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-13",
    "active": true
   },
   {
@@ -431,7 +431,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-13",
    "active": true
   },
   {
@@ -1012,6 +1012,50 @@
    "active": true
   },
   {
+   "id": "wd:dupont:251144W",
+   "title": "Healthcare Solutions Regional Marketing APAC",
+   "company": "杜邦 DuPont",
+   "city": "上海",
+   "industry": "材料",
+   "url": "https://dupont.wd5.myworkdayjobs.com/Jobs/job/AP-CN-Shanghai-Zhangjiang-Cailun/Healthcare-Solutions-Regional-Marketing-APAC_251144W",
+   "source": "外企官网",
+   "origin": "Workday 官方招聘页",
+   "posted": "2026-12-11",
+   "detail": true,
+   "desc_hint": "",
+   "score": 40,
+   "track": "market",
+   "kind": "社招",
+   "reasons": [
+    "市场/品牌"
+   ],
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-13",
+   "active": true
+  },
+  {
+   "id": "wd:mdlz:R-183968",
+   "title": "Management Trainee",
+   "company": "亿滋 Mondelēz",
+   "city": "上海",
+   "industry": "快消",
+   "url": "https://mdlz.wd3.myworkdayjobs.com/External/job/Shanghai-China/Management-Trainee_R-183968",
+   "source": "外企官网",
+   "origin": "Workday 官方招聘页",
+   "posted": "2026-12-11",
+   "detail": true,
+   "desc_hint": "",
+   "score": 40,
+   "track": "market",
+   "kind": "校招",
+   "reasons": [
+    "管培生"
+   ],
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-13",
+   "active": true
+  },
+  {
    "id": "yjs:008165522",
    "title": "总裁办管培生",
    "company": "科济生物医药（上海）有限公司",
@@ -1029,52 +1073,6 @@
    ],
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-12",
-   "active": true
-  },
-  {
-   "id": "wd:dupont:251144W",
-   "title": "Healthcare Solutions Regional Marketing APAC",
-   "company": "杜邦 DuPont",
-   "city": "上海",
-   "industry": "材料",
-   "url": "https://dupont.wd5.myworkdayjobs.com/Jobs/job/AP-CN-Shanghai-Zhangjiang-Cailun/Healthcare-Solutions-Regional-Marketing-APAC_251144W",
-   "source": "外企官网",
-   "origin": "Workday 官方招聘页",
-   "posted": "2026-12-11",
-   "exp_years": null,
-   "desc_hint": "",
-   "detail": true,
-   "score": 40,
-   "track": "market",
-   "kind": "社招",
-   "reasons": [
-    "市场/品牌"
-   ],
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
-   "active": true
-  },
-  {
-   "id": "wd:mdlz:R-183968",
-   "title": "Management Trainee",
-   "company": "亿滋 Mondelēz",
-   "city": "上海",
-   "industry": "快消",
-   "url": "https://mdlz.wd3.myworkdayjobs.com/External/job/Shanghai-China/Management-Trainee_R-183968",
-   "source": "外企官网",
-   "origin": "Workday 官方招聘页",
-   "posted": "2026-12-11",
-   "exp_years": null,
-   "desc_hint": "",
-   "detail": true,
-   "score": 40,
-   "track": "market",
-   "kind": "校招",
-   "reasons": [
-    "管培生"
-   ],
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
    "active": true
   },
   {
@@ -1757,7 +1755,7 @@
     "检测/应用"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-13",
    "active": true
   },
   {
@@ -1882,7 +1880,7 @@
     "1年经验即可"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-13",
    "active": true
   },
   {
@@ -1987,7 +1985,7 @@
     "商务/产品"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-13",
    "active": true
   },
   {
@@ -2029,7 +2027,7 @@
     "检测/应用"
    ],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-13",
    "active": true
   },
   {
@@ -2075,7 +2073,7 @@
     "要求4年+经验"
    ],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-13",
    "active": true
   },
   {
@@ -2099,7 +2097,7 @@
     "要求5年+经验"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-13",
    "active": true
   },
   {
@@ -2123,7 +2121,7 @@
     "要求5年+经验"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-13",
    "active": true
   }
  ]
