@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13 21:36",
+ "updated_at": "2026-12-14 08:00",
  "count": 102,
  "jobs": [
   {
@@ -67,7 +67,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "active": true
   },
   {
@@ -408,7 +408,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "active": true
   },
   {
@@ -431,7 +431,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "active": true
   },
   {
@@ -1012,26 +1012,6 @@
    "active": true
   },
   {
-   "id": "yjs:008165522",
-   "title": "总裁办管培生",
-   "company": "科济生物医药（上海）有限公司",
-   "city": "上海",
-   "url": "https://www.yingjiesheng.com/job-008-165-522.html",
-   "posted": "2026-12-11",
-   "source": "应届生求职网",
-   "origin": "前程无忧(51JOB)",
-   "cat": "管理",
-   "score": 40,
-   "track": "market",
-   "kind": "校招",
-   "reasons": [
-    "管培生"
-   ],
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-13",
-   "active": true
-  },
-  {
    "id": "wd:dupont:251144W",
    "title": "Healthcare Solutions Regional Marketing APAC",
    "company": "杜邦 DuPont",
@@ -1050,7 +1030,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "active": true
   },
   {
@@ -1065,6 +1045,26 @@
    "posted": "2026-12-11",
    "detail": true,
    "desc_hint": "",
+   "score": 40,
+   "track": "market",
+   "kind": "校招",
+   "reasons": [
+    "管培生"
+   ],
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
+   "active": true
+  },
+  {
+   "id": "yjs:008165522",
+   "title": "总裁办管培生",
+   "company": "科济生物医药（上海）有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-165-522.html",
+   "posted": "2026-12-11",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "管理",
    "score": 40,
    "track": "market",
    "kind": "校招",
@@ -1755,7 +1755,7 @@
     "检测/应用"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "active": true
   },
   {
@@ -1880,7 +1880,7 @@
     "1年经验即可"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "active": true
   },
   {
@@ -1985,7 +1985,7 @@
     "商务/产品"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "active": true
   },
   {
@@ -2027,7 +2027,7 @@
     "检测/应用"
    ],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "active": true
   },
   {
@@ -2073,7 +2073,7 @@
     "要求4年+经验"
    ],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "active": true
   },
   {
@@ -2097,7 +2097,7 @@
     "要求5年+经验"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "active": true
   },
   {
@@ -2121,7 +2121,7 @@
     "要求5年+经验"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "active": true
   }
  ]
