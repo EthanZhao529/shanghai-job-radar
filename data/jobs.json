@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15 08:00",
+ "updated_at": "2026-12-15 15:00",
  "count": 111,
  "jobs": [
   {
@@ -1917,9 +1917,8 @@
    "origin": "Workday 官方招聘页",
    "posted": "2026-12-14",
    "deadline": "2026-12-28",
-   "exp_years": null,
-   "desc_hint": "",
    "detail": true,
+   "desc_hint": "",
    "score": 31,
    "track": "market",
    "kind": "实习",
@@ -2171,8 +2170,8 @@
    "origin": "Workday 官方招聘页",
    "posted": "2026-12-14",
    "exp_years": 4,
-   "desc_hint": "",
    "detail": true,
+   "desc_hint": "",
    "score": 25,
    "track": "env",
    "kind": "社招",
@@ -2319,7 +2318,7 @@
    ],
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-15",
-   "active": true
+   "active": false
   }
  ]
 }
