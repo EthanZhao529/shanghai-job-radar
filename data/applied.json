@@ -806,7 +806,7 @@
    "company": "上海余领信息科技",
    "title": "产品专员/助理",
    "channel": "BOSS直聘",
-   "status": "已投递",
+   "status": "已读·HR回复",
    "note": "上海闵行 · 7-12K·13薪 · 市场版招呼语"
   },
   {
@@ -918,7 +918,7 @@
    "company": "出类",
    "title": "投资分析师",
    "channel": "BOSS直聘",
-   "status": "已投递",
+   "status": "婉拒",
    "note": "上海黄浦 · 9-12K · 市场版招呼语"
   },
   {
@@ -926,7 +926,7 @@
    "company": "顽岩资产",
    "title": "商业分析师 (Business Analyst)",
    "channel": "BOSS直聘",
-   "status": "已投递",
+   "status": "已读",
    "note": "上海浦东 · 15-20K·14薪 · 市场版招呼语"
   },
   {
@@ -934,7 +934,7 @@
    "company": "上海华岭",
    "title": "质量工程师",
    "channel": "BOSS直聘",
-   "status": "已投递",
+   "status": "已读",
    "note": "上海浦东 · 8-12K·15薪 · 环境版招呼语"
   },
   {
@@ -958,7 +958,7 @@
    "company": "立讯通讯",
    "title": "PQE助理工程师",
    "channel": "BOSS直聘",
-   "status": "已投递",
+   "status": "已读",
    "note": "上海普陀 · 9-14K · 环境版招呼语"
   },
   {
@@ -974,7 +974,7 @@
    "company": "御微半导体",
    "title": "2027届-质量工程师",
    "channel": "BOSS直聘",
-   "status": "已投递",
+   "status": "已读",
    "note": "上海浦东 · 12-20K·14薪 · 环境版招呼语"
   },
   {
@@ -982,7 +982,7 @@
    "company": "恩井科技",
    "title": "助理过程质量工程师",
    "channel": "BOSS直聘",
-   "status": "已投递",
+   "status": "已读",
    "note": "上海浦东 · 10-13K·13薪 · 环境版招呼语"
   },
   {
@@ -1014,8 +1014,128 @@
    "company": "延锋座椅",
    "title": "YFS-质量类（天津）",
    "channel": "BOSS直聘",
-   "status": "已投递",
+   "status": "已读",
    "note": "天津武清 · 7-9K·16薪 · 环境版招呼语"
+  },
+  {
+   "time": "09:08",
+   "company": "远景能源",
+   "title": "质量运营工程师-电气",
+   "channel": "BOSS直聘",
+   "status": "已投递",
+   "note": "上海黄浦 · 15-20K·14薪 · 环境版招呼语"
+  },
+  {
+   "time": "09:10",
+   "company": "台达电子",
+   "title": "QA质量工程师（电力电子）",
+   "channel": "BOSS直聘",
+   "status": "已投递",
+   "note": "上海浦东 · 12-15K·14薪 · 环境版招呼语"
+  },
+  {
+   "time": "09:11",
+   "company": "国星宇航",
+   "title": "来料质量控制IQC",
+   "channel": "BOSS直聘",
+   "status": "已投递",
+   "note": "上海闵行 · 12-17K · 环境版招呼语"
+  },
+  {
+   "time": "09:12",
+   "company": "禾赛科技",
+   "title": "电子供应商质量工程师（SQE）(A189368)",
+   "channel": "BOSS直聘",
+   "status": "已投递",
+   "note": "上海嘉定 · 18-30K·15薪 · 环境版招呼语"
+  },
+  {
+   "time": "09:14",
+   "company": "上海民用航空电子系统",
+   "title": "通用质量特性工程师",
+   "channel": "BOSS直聘",
+   "status": "已投递",
+   "note": "上海闵行 · 20-25K · 环境版招呼语"
+  },
+  {
+   "time": "09:15",
+   "company": "延锋汽车安全",
+   "title": "YFSS - 2027 - 工艺/质量/设备/物流 - 上海",
+   "channel": "BOSS直聘",
+   "status": "已投递",
+   "note": "上海浦东 · 9-13K·15薪 · 环境版招呼语"
+  },
+  {
+   "time": "09:16",
+   "company": "可镭技术",
+   "title": "可靠性测试工程师 J10063",
+   "channel": "BOSS直聘",
+   "status": "已投递",
+   "note": "上海浦东 · 18-25K·14薪 · 环境版招呼语"
+  },
+  {
+   "time": "09:18",
+   "company": "远山医疗",
+   "title": "医疗器械生产/质量管理",
+   "channel": "BOSS直聘",
+   "status": "已投递",
+   "note": "天津西青 · 5-10K · 环境版招呼语"
+  },
+  {
+   "time": "09:19",
+   "company": "瑞迈特",
+   "title": "工艺工程师-27届(J10529)",
+   "channel": "BOSS直聘",
+   "status": "已投递",
+   "note": "天津武清 · 7-9K·13薪 · 环境版招呼语"
+  },
+  {
+   "time": "09:20",
+   "company": "福耀玻璃",
+   "title": "管培生生产管理方向（2025-2026届毕业生）",
+   "channel": "BOSS直聘",
+   "status": "已投递",
+   "note": "天津西青 · 7-10K·13薪 · 市场版招呼语"
+  },
+  {
+   "time": "09:21",
+   "company": "康龙化成",
+   "title": "2027届-本科-助理工程师-天津",
+   "channel": "BOSS直聘",
+   "status": "已投递",
+   "note": "天津滨海新区 · 6-8K · 环境版招呼语"
+  },
+  {
+   "time": "09:23",
+   "company": "汇舸环保",
+   "title": "轮机设计工程师",
+   "channel": "BOSS直聘",
+   "status": "已投递",
+   "note": "上海浦东 · 8-13K·15薪 · 环境版招呼语"
+  },
+  {
+   "time": "09:24",
+   "company": "天马(上海浦西)",
+   "title": "工艺工程师",
+   "channel": "BOSS直聘",
+   "status": "已投递",
+   "note": "上海闵行 · 8-9K · 环境版招呼语"
+  },
+  {
+   "time": "09:25",
+   "company": "澳华内镜",
+   "title": "工艺工程师（2027应届生）",
+   "channel": "BOSS直聘",
+   "status": "已投递",
+   "note": "上海闵行 · 12-16K·14薪 · 环境版招呼语"
+  },
+  {
+   "time": "09:26",
+   "company": "中芯国际",
+   "title": "工艺工程师-张江（2027届校招）-Fab8 Diff",
+   "channel": "BOSS直聘",
+   "status": "已投递",
+   "note": "上海浦东 · 12-20K · 环境版招呼语"
   }
  ]
 }
