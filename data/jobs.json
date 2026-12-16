@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-16 08:00",
- "count": 120,
+ "updated_at": "2026-12-16 15:00",
+ "count": 121,
  "jobs": [
   {
    "id": "yjs:008167132",
@@ -2116,7 +2116,7 @@
    ],
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-16",
-   "active": true
+   "active": false
   },
   {
    "id": "wd:covestro:JR-2026-02657",
@@ -2481,6 +2481,31 @@
     "要求5年+经验"
    ],
    "first_seen": "2026-12-04",
+   "last_seen": "2026-12-16",
+   "active": true
+  },
+  {
+   "id": "wd:agilent:4039303",
+   "title": "Software Engineering - Lab Automation and Software",
+   "company": "安捷伦 Agilent",
+   "city": "上海",
+   "industry": "分析仪器",
+   "url": "https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/China-Shanghai/Software-Engineering---Lab-Automation-and-Software_4039303",
+   "source": "外企官网",
+   "origin": "Workday 官方招聘页",
+   "posted": "2026-12-16",
+   "exp_years": 5,
+   "desc_hint": "",
+   "detail": true,
+   "score": 15,
+   "track": "env",
+   "kind": "社招",
+   "reasons": [
+    "检测/应用",
+    "环保类公司",
+    "要求5年+经验"
+   ],
+   "first_seen": "2026-12-16",
    "last_seen": "2026-12-16",
    "active": true
   },
