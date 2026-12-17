@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-17 08:00",
- "count": 130,
+ "updated_at": "2026-12-17 14:06",
+ "count": 132,
  "jobs": [
   {
    "id": "yjs:008167132",
@@ -11,8 +11,8 @@
    "posted": "2026-12-15",
    "source": "应届生求职网",
    "origin": "前程无忧(51JOB)",
-   "cat": "管理",
-   "score": 80,
+   "cat": "市场营销",
+   "score": 88,
    "track": "cross",
    "kind": "校招",
    "reasons": [
@@ -34,7 +34,7 @@
    "posted": "2026-12-14",
    "source": "应届生求职网",
    "origin": "重庆对外经贸学院",
-   "cat": "市场营销",
+   "cat": "媒体广告",
    "score": 78,
    "track": "market",
    "kind": "校招",
@@ -157,6 +157,29 @@
    "active": true
   },
   {
+   "id": "yjs:008167128",
+   "title": "海外销售管培生",
+   "company": "苏州中来光伏新材股份有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-167-128.html",
+   "posted": "2026-12-15",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "市场营销",
+   "score": 68,
+   "track": "cross",
+   "kind": "校招",
+   "reasons": [
+    "专业×市场交叉",
+    "销售/客户",
+    "管培生",
+    "环保类公司"
+   ],
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
+   "active": true
+  },
+  {
    "id": "yjs:008159242",
    "title": "销售管培生-全国就近分配",
    "company": "上海微谱检测科技集团股份有限公司",
@@ -210,7 +233,7 @@
    "posted": "2026-12-16",
    "source": "应届生求职网",
    "origin": "前程无忧(51JOB)",
-   "cat": "市场营销",
+   "cat": "媒体广告",
    "score": 63,
    "track": "market",
    "kind": "社招",
@@ -239,7 +262,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "active": true
   },
   {
@@ -327,29 +350,6 @@
    "active": true
   },
   {
-   "id": "yjs:008167128",
-   "title": "海外销售管培生",
-   "company": "苏州中来光伏新材股份有限公司",
-   "city": "上海",
-   "url": "https://www.yingjiesheng.com/job-008-167-128.html",
-   "posted": "2026-12-15",
-   "source": "应届生求职网",
-   "origin": "前程无忧(51JOB)",
-   "cat": "管理",
-   "score": 60,
-   "track": "cross",
-   "kind": "校招",
-   "reasons": [
-    "专业×市场交叉",
-    "销售/客户",
-    "管培生",
-    "环保类公司"
-   ],
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-17",
-   "active": true
-  },
-  {
    "id": "yjs:008168292",
    "title": "管培生",
    "company": "上海五角场环保科技有限责任公司",
@@ -358,7 +358,7 @@
    "posted": "2026-12-16",
    "source": "应届生求职网",
    "origin": "前程无忧(51JOB)",
-   "cat": "环境",
+   "cat": "化学化工",
    "score": 58,
    "track": "cross",
    "kind": "校招",
@@ -669,7 +669,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "active": true
   },
   {
@@ -690,7 +690,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "active": true
   },
   {
@@ -912,7 +912,7 @@
    "posted": "2026-12-15",
    "source": "应届生求职网",
    "origin": "前程无忧(51JOB)",
-   "cat": "市场营销",
+   "cat": "媒体广告",
    "score": 48,
    "track": "market",
    "kind": "社招",
@@ -961,7 +961,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "active": true
   },
   {
@@ -1001,7 +1001,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "active": true
   },
   {
@@ -1061,7 +1061,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "active": true
   },
   {
@@ -1161,7 +1161,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "active": true
   },
   {
@@ -1350,6 +1350,46 @@
    "active": true
   },
   {
+   "id": "yjs:008168471",
+   "title": "MT集团管培生",
+   "company": "广西大参林连锁药店有限公司",
+   "city": "全国",
+   "url": "https://www.yingjiesheng.com/job-008-168-471.html",
+   "posted": "2026-12-17",
+   "source": "应届生求职网",
+   "origin": "广西大学",
+   "cat": "管理",
+   "score": 40,
+   "track": "market",
+   "kind": "校招",
+   "reasons": [
+    "管培生"
+   ],
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "active": true
+  },
+  {
+   "id": "yjs:008168215",
+   "title": "制剂管培生-QA",
+   "company": "上海复宏汉霖生物技术股份有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-168-215.html",
+   "posted": "2026-12-16",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "化学化工",
+   "score": 40,
+   "track": "market",
+   "kind": "校招",
+   "reasons": [
+    "管培生"
+   ],
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
+   "active": true
+  },
+  {
    "id": "yjs:008168085",
    "title": "零售管培生",
    "company": "远梦家居用品股份有限公司",
@@ -1410,26 +1450,6 @@
    "active": true
   },
   {
-   "id": "yjs:008168215",
-   "title": "制剂管培生-QA",
-   "company": "上海复宏汉霖生物技术股份有限公司",
-   "city": "上海",
-   "url": "https://www.yingjiesheng.com/job-008-168-215.html",
-   "posted": "2026-12-16",
-   "source": "应届生求职网",
-   "origin": "前程无忧(51JOB)",
-   "cat": "化学化工",
-   "score": 40,
-   "track": "market",
-   "kind": "校招",
-   "reasons": [
-    "管培生"
-   ],
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
-   "active": true
-  },
-  {
    "id": "yjs:008167456",
    "title": "农药技术推广",
    "company": "中迅集团",
@@ -1466,7 +1486,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "active": true
   },
   {
@@ -1734,26 +1754,6 @@
    "active": true
   },
   {
-   "id": "yjs:008167404",
-   "title": "Marketing Intern",
-   "company": "宾三得利洋酒贸易（上海）有限公司",
-   "city": "上海",
-   "url": "https://www.yingjiesheng.com/job-008-167-404.html",
-   "posted": "2026-12-15",
-   "source": "应届生求职网",
-   "origin": "前程无忧(51JOB)",
-   "cat": "市场营销",
-   "score": 36,
-   "track": "market",
-   "kind": "实习",
-   "reasons": [
-    "市场/品牌"
-   ],
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-17",
-   "active": true
-  },
-  {
    "id": "yjs:008167129",
    "title": "实验室分析员（实习岗）",
    "company": "上海绿嗨环保科技有限公司",
@@ -1771,7 +1771,27 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
+   "active": true
+  },
+  {
+   "id": "yjs:008167404",
+   "title": "Marketing Intern",
+   "company": "宾三得利洋酒贸易（上海）有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-167-404.html",
+   "posted": "2026-12-15",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "市场营销",
+   "score": 36,
+   "track": "market",
+   "kind": "实习",
+   "reasons": [
+    "市场/品牌"
+   ],
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "active": true
   },
   {
@@ -1811,7 +1831,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "active": true
   },
   {
@@ -1831,7 +1851,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "active": true
   },
   {
@@ -1871,7 +1891,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "active": true
   },
   {
@@ -2111,7 +2131,7 @@
     "销售/客户"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "active": true
   },
   {
@@ -2131,7 +2151,7 @@
     "销售/客户"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "active": true
   },
   {
@@ -2172,7 +2192,7 @@
     "检测/应用"
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "active": true
   },
   {
@@ -2212,7 +2232,7 @@
     "检测/应用"
    ],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "active": true
   },
   {
@@ -2278,6 +2298,26 @@
     "检测/应用"
    ],
    "first_seen": "2026-12-04",
+   "last_seen": "2026-12-17",
+   "active": true
+  },
+  {
+   "id": "yjs:008168421",
+   "title": "销售工程师",
+   "company": "上海克拉电子有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-168-421.html",
+   "posted": "2026-12-17",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "市场营销",
+   "score": 28,
+   "track": "market",
+   "kind": "社招",
+   "reasons": [
+    "销售/客户"
+   ],
+   "first_seen": "2026-12-17",
    "last_seen": "2026-12-17",
    "active": true
   },
