@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-17 14:06",
- "count": 132,
+ "updated_at": "2026-12-17 23:11",
+ "count": 141,
  "jobs": [
   {
    "id": "yjs:008167132",
@@ -736,6 +736,27 @@
    "active": true
   },
   {
+   "id": "yjs:008168832",
+   "title": "海外销售管培生",
+   "company": "上海海隆赛能新材料股份有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-168-832.html",
+   "posted": "2026-12-17",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "化学化工",
+   "score": 50,
+   "track": "market",
+   "kind": "校招",
+   "reasons": [
+    "销售/客户",
+    "管培生"
+   ],
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "active": true
+  },
+  {
    "id": "yjs:008167237",
    "title": "销售培训生",
    "company": "日邮物流（中国）有限公司",
@@ -861,6 +882,46 @@
    ],
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-04",
+   "active": true
+  },
+  {
+   "id": "yjs:008168789",
+   "title": "化学检测（2027毕业生）",
+   "company": "前锦网络信息技术（上海）有限公司",
+   "city": "唐山",
+   "url": "https://www.yingjiesheng.com/job-008-168-789.html",
+   "posted": "2026-12-17",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "化学化工",
+   "score": 48,
+   "track": "env",
+   "kind": "校招",
+   "reasons": [
+    "检测/应用"
+   ],
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "active": true
+  },
+  {
+   "id": "yjs:008168753",
+   "title": "品牌专员(J10447)",
+   "company": "上海承葛生物科技有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-168-753.html",
+   "posted": "2026-12-17",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "媒体广告",
+   "score": 48,
+   "track": "market",
+   "kind": "社招",
+   "reasons": [
+    "市场/品牌"
+   ],
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
    "active": true
   },
   {
@@ -1358,6 +1419,46 @@
    "posted": "2026-12-17",
    "source": "应届生求职网",
    "origin": "广西大学",
+   "cat": "管理",
+   "score": 40,
+   "track": "market",
+   "kind": "校招",
+   "reasons": [
+    "管培生"
+   ],
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "active": true
+  },
+  {
+   "id": "yjs:008168803",
+   "title": "管培生（物业管理方向）",
+   "company": "上海汇成物业有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-168-803.html",
+   "posted": "2026-12-17",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "管理",
+   "score": 40,
+   "track": "market",
+   "kind": "校招",
+   "reasons": [
+    "管培生"
+   ],
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "active": true
+  },
+  {
+   "id": "yjs:008168536",
+   "title": "2027管理培训生",
+   "company": "上海百联物业管理有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-168-536.html",
+   "posted": "2026-12-17",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
    "cat": "管理",
    "score": 40,
    "track": "market",
@@ -2095,6 +2196,26 @@
    "active": true
   },
   {
+   "id": "yjs:008168831",
+   "title": "技术型销售管培生",
+   "company": "上海海隆赛能新材料股份有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-168-831.html",
+   "posted": "2026-12-17",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "化学化工",
+   "score": 35,
+   "track": "market",
+   "kind": "校招",
+   "reasons": [
+    "销售/客户"
+   ],
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "active": true
+  },
+  {
    "id": "yjs:008162833",
    "title": "27届大客户销售（TOB端）",
    "company": "牧原食品集团股份有限公司",
@@ -2298,6 +2419,26 @@
     "检测/应用"
    ],
    "first_seen": "2026-12-04",
+   "last_seen": "2026-12-17",
+   "active": true
+  },
+  {
+   "id": "yjs:008168725",
+   "title": "海外电话销售",
+   "company": "川禾亿联（上海）文化发展有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-168-725.html",
+   "posted": "2026-12-17",
+   "source": "应届生求职网",
+   "origin": "上海外国语大学",
+   "cat": "媒体广告",
+   "score": 28,
+   "track": "market",
+   "kind": "社招",
+   "reasons": [
+    "销售/客户"
+   ],
+   "first_seen": "2026-12-17",
    "last_seen": "2026-12-17",
    "active": true
   },
@@ -2545,6 +2686,46 @@
     "商务/产品"
    ],
    "first_seen": "2026-12-04",
+   "last_seen": "2026-12-17",
+   "active": true
+  },
+  {
+   "id": "yjs:008168752",
+   "title": "运营专员(J10521)",
+   "company": "上海承葛生物科技有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-168-752.html",
+   "posted": "2026-12-17",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "管理",
+   "score": 25,
+   "track": "market",
+   "kind": "社招",
+   "reasons": [
+    "运营/内容"
+   ],
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "active": true
+  },
+  {
+   "id": "yjs:008168681",
+   "title": "运营专员/社群运营",
+   "company": "上海摩易信息科技发展有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-168-681.html",
+   "posted": "2026-12-17",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "专业不限",
+   "score": 25,
+   "track": "market",
+   "kind": "社招",
+   "reasons": [
+    "运营/内容"
+   ],
+   "first_seen": "2026-12-17",
    "last_seen": "2026-12-17",
    "active": true
   },
