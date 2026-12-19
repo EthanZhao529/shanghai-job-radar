@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18 23:06",
+ "updated_at": "2026-12-19 13:27",
  "count": 149,
  "jobs": [
   {
@@ -22,7 +22,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -43,7 +43,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -86,7 +86,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -132,7 +132,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -197,7 +197,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -263,7 +263,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -283,7 +283,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -304,7 +304,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -325,7 +325,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -346,7 +346,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -389,7 +389,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -410,7 +410,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -673,6 +673,27 @@
    "active": true
   },
   {
+   "id": "yjs:008169456",
+   "title": "新媒体运营实习生",
+   "company": "桂宁（上海）实验器材有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-169-456.html",
+   "posted": "2026-12-19",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "媒体广告",
+   "score": 51,
+   "track": "market",
+   "kind": "实习",
+   "reasons": [
+    "市场/品牌",
+    "运营/内容"
+   ],
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "active": true
+  },
+  {
    "id": "yjs:008162280",
    "title": "新媒体运营实习生",
    "company": "上海国尚传家信息服务有限公司",
@@ -690,7 +711,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -775,7 +796,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -796,7 +817,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -817,7 +838,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -838,7 +859,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -965,7 +986,7 @@
     "检测/应用"
    ],
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -985,7 +1006,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -1005,7 +1026,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -1025,7 +1046,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -1045,7 +1066,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -1065,7 +1086,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -1146,7 +1167,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -1186,7 +1207,7 @@
     "环境/水/碳"
    ],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -1206,7 +1227,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -1387,7 +1408,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -1452,7 +1473,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -1514,7 +1535,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -1534,7 +1555,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -1554,7 +1575,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -1574,7 +1595,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -1594,7 +1615,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -1614,7 +1635,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -1634,7 +1655,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -1654,7 +1675,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -1694,7 +1715,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -1818,7 +1839,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -1958,7 +1979,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -1978,7 +1999,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -1998,7 +2019,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -2018,7 +2039,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -2079,7 +2100,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -2099,7 +2120,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -2139,7 +2160,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -2359,7 +2380,7 @@
     "销售/客户"
    ],
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -2399,7 +2420,7 @@
     "销售/客户"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -2460,7 +2481,7 @@
     "检测/应用"
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -2500,7 +2521,7 @@
     "检测/应用"
    ],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -2541,7 +2562,7 @@
     "销售/客户"
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -2607,7 +2628,7 @@
     "销售/客户"
    ],
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -2627,7 +2648,7 @@
     "销售/客户"
    ],
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -2647,7 +2668,7 @@
     "销售/客户"
    ],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -2874,7 +2895,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -2894,7 +2915,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -2914,7 +2935,7 @@
     "检测/应用"
    ],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "active": true
   },
   {
@@ -3078,30 +3099,6 @@
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-17",
    "active": true
-  },
-  {
-   "id": "wd:3m:R01164548",
-   "title": "Segment Marketing Specialist",
-   "company": "3M 中国",
-   "city": "上海",
-   "industry": "多元化工",
-   "url": "https://3m.wd1.myworkdayjobs.com/Search/job/CN-Shanghai/Segment-Marketing-Specialist_R01164548",
-   "source": "外企官网",
-   "origin": "Workday 官方招聘页",
-   "posted": "2026-11-03",
-   "exp_years": 5,
-   "detail": true,
-   "desc_hint": "",
-   "score": 15,
-   "track": "market",
-   "kind": "社招",
-   "reasons": [
-    "市场/品牌",
-    "要求5年+经验"
-   ],
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-15",
-   "active": false
   }
  ]
 }
