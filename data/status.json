@@ -1,12 +1,20 @@
 {
- "checked_at": "2026-12-21 13:53",
+ "checked_at": "2026-12-22 01:58",
  "sources": {
   "应届生求职网": {
-   "ok": true,
-   "checked_at": "2026-12-21 13:53",
+   "ok": false,
+   "checked_at": "2026-12-22 01:58",
    "last_ok": "2026-12-21 13:53",
-   "raw": 210,
-   "errors": []
+   "raw": 0,
+   "errors": [
+    "环境:ReadTimeout",
+    "天文地理:ReadTimeout",
+    "化学化工:0条(可能被验证拦截)",
+    "市场营销:0条(可能被验证拦截)",
+    "媒体广告:0条(可能被验证拦截)",
+    "管理:ReadTimeout",
+    "专业不限:ReadTimeout"
+   ]
   },
   "外企官网": {
    "ok": true,
