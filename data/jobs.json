@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-23 14:15",
- "count": 166,
+ "updated_at": "2026-12-23 23:51",
+ "count": 173,
  "jobs": [
   {
    "id": "yjs:008167132",
@@ -1687,6 +1687,66 @@
    "active": true
   },
   {
+   "id": "yjs:008170911",
+   "title": "Program Management Trainee",
+   "company": "利勃海尔（中国）有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-170-911.html",
+   "posted": "2026-12-23",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "管理",
+   "score": 40,
+   "track": "market",
+   "kind": "校招",
+   "reasons": [
+    "管培生"
+   ],
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "active": true
+  },
+  {
+   "id": "yjs:008170982",
+   "title": "阿迪达斯上海南东品牌中心库房管理员",
+   "company": "阿迪达斯体育（中国）有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-170-982.html",
+   "posted": "2026-12-23",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "管理",
+   "score": 40,
+   "track": "market",
+   "kind": "社招",
+   "reasons": [
+    "市场/品牌"
+   ],
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "active": true
+  },
+  {
+   "id": "yjs:008170897",
+   "title": "零售管培生",
+   "company": "山姆（上海）超市有限责任公司",
+   "city": "上海苏州",
+   "url": "https://www.yingjiesheng.com/job-008-170-897.html",
+   "posted": "2026-12-23",
+   "source": "应届生求职网",
+   "origin": "辽宁大学",
+   "cat": "专业不限",
+   "score": 40,
+   "track": "market",
+   "kind": "校招",
+   "reasons": [
+    "管培生"
+   ],
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "active": true
+  },
+  {
    "id": "yjs:008170565",
    "title": "市场专员",
    "company": "上海美武信息技术有限公司",
@@ -2291,6 +2351,46 @@
    "active": true
   },
   {
+   "id": "yjs:008170972",
+   "title": "APAC Marketing Intern",
+   "company": "绫臻贸易（上海）有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-170-972.html",
+   "posted": "2026-12-23",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "市场营销",
+   "score": 36,
+   "track": "market",
+   "kind": "实习",
+   "reasons": [
+    "市场/品牌"
+   ],
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "active": true
+  },
+  {
+   "id": "yjs:008170849",
+   "title": "市场营销助理(实习)",
+   "company": "勤客展览展示（上海）有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-170-849.html",
+   "posted": "2026-12-23",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "市场营销",
+   "score": 36,
+   "track": "market",
+   "kind": "实习",
+   "reasons": [
+    "市场/品牌"
+   ],
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "active": true
+  },
+  {
    "id": "yjs:008170139",
    "title": "推广活动实习生",
    "company": "上海光翼商业管理有限公司",
@@ -2325,6 +2425,26 @@
    "kind": "实习",
    "reasons": [
     "市场/品牌"
+   ],
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
+   "active": true
+  },
+  {
+   "id": "yjs:008169864",
+   "title": "商务助理",
+   "company": "浙江四兄绳业有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-169-864.html",
+   "posted": "2026-12-21",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "市场营销",
+   "score": 36,
+   "track": "market",
+   "kind": "社招",
+   "reasons": [
+    "商务/产品"
    ],
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-23",
@@ -2692,6 +2812,26 @@
    "active": true
   },
   {
+   "id": "yjs:008170838",
+   "title": "校招-国内销售(J10091)",
+   "company": "中邮科技股份有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-170-838.html",
+   "posted": "2026-12-23",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "专业不限",
+   "score": 35,
+   "track": "market",
+   "kind": "校招",
+   "reasons": [
+    "销售/客户"
+   ],
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "active": true
+  },
+  {
    "id": "yjs:008168831",
    "title": "技术型销售管培生",
    "company": "上海海隆赛能新材料股份有限公司",
@@ -2790,6 +2930,26 @@
    ],
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-08",
+   "active": true
+  },
+  {
+   "id": "yjs:008169342",
+   "title": "运营专员(J10521)",
+   "company": "上海承葛生物科技有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-169-342.html",
+   "posted": "2026-12-18",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "市场营销",
+   "score": 33,
+   "track": "market",
+   "kind": "社招",
+   "reasons": [
+    "运营/内容"
+   ],
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-23",
    "active": true
   },
   {
@@ -2940,22 +3100,22 @@
    "active": true
   },
   {
-   "id": "yjs:008169864",
-   "title": "商务助理",
-   "company": "浙江四兄绳业有限公司",
+   "id": "yjs:008078354",
+   "title": "营销推广实习生 可转正",
+   "company": "上海安兴实业集团有限公司",
    "city": "上海",
-   "url": "https://www.yingjiesheng.com/job-008-169-864.html",
-   "posted": "2026-12-21",
+   "url": "https://www.yingjiesheng.com/job-008-078-354.html",
+   "posted": "2026-12-23",
    "source": "应届生求职网",
    "origin": "前程无忧(51JOB)",
    "cat": "管理",
    "score": 28,
    "track": "market",
-   "kind": "社招",
+   "kind": "实习",
    "reasons": [
-    "商务/产品"
+    "市场/品牌"
    ],
-   "first_seen": "2026-12-22",
+   "first_seen": "2026-12-23",
    "last_seen": "2026-12-23",
    "active": true
   },
@@ -3221,26 +3381,6 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23",
-   "active": true
-  },
-  {
-   "id": "yjs:008169342",
-   "title": "运营专员(J10521)",
-   "company": "上海承葛生物科技有限公司",
-   "city": "上海",
-   "url": "https://www.yingjiesheng.com/job-008-169-342.html",
-   "posted": "2026-12-18",
-   "source": "应届生求职网",
-   "origin": "前程无忧(51JOB)",
-   "cat": "管理",
-   "score": 25,
-   "track": "market",
-   "kind": "社招",
-   "reasons": [
-    "运营/内容"
-   ],
-   "first_seen": "2026-12-18",
    "last_seen": "2026-12-23",
    "active": true
   },
