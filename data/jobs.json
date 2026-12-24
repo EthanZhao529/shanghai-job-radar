@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-24 14:22",
- "count": 173,
+ "updated_at": "2026-12-24 23:46",
+ "count": 174,
  "jobs": [
   {
    "id": "yjs:008167132",
@@ -3073,6 +3073,26 @@
    ],
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-17",
+   "active": true
+  },
+  {
+   "id": "yjs:008171319",
+   "title": "海外销售工程师",
+   "company": "上海锐开电气设备有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-171-319.html",
+   "posted": "2026-12-24",
+   "source": "应届生求职网",
+   "origin": "南京工程学院",
+   "cat": "市场营销",
+   "score": 28,
+   "track": "market",
+   "kind": "社招",
+   "reasons": [
+    "销售/客户"
+   ],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
    "active": true
   },
   {
