@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-25 14:25",
- "count": 172,
+ "updated_at": "2026-12-25 23:49",
+ "count": 174,
  "jobs": [
   {
    "id": "yjs:008167132",
@@ -112,6 +112,27 @@
    ],
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-17",
+   "active": true
+  },
+  {
+   "id": "yjs:008171827",
+   "title": "学术推广管培生（眼科业务）-2027届校招",
+   "company": "深圳市康哲药业有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-171-827.html",
+   "posted": "2026-12-25",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "管理",
+   "score": 70,
+   "track": "market",
+   "kind": "校招",
+   "reasons": [
+    "市场/品牌",
+    "管培生"
+   ],
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -304,7 +325,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -325,7 +346,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -346,7 +367,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -410,7 +431,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -1327,7 +1348,7 @@
     "环境/水/碳"
    ],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -1671,7 +1692,7 @@
    "posted": "2026-12-23",
    "source": "应届生求职网",
    "origin": "前程无忧(51JOB)",
-   "cat": "管理",
+   "cat": "天文地理",
    "score": 40,
    "track": "market",
    "kind": "校招",
@@ -2143,7 +2164,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -2283,7 +2304,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -2303,7 +2324,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -3334,6 +3355,26 @@
    ],
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-11",
+   "active": true
+  },
+  {
+   "id": "yjs:008171750",
+   "title": "FAE技术支持工程师",
+   "company": "台达电子企业管理（上海）有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-171-750.html",
+   "posted": "2026-12-25",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "管理",
+   "score": 25,
+   "track": "env",
+   "kind": "社招",
+   "reasons": [
+    "检测/应用"
+   ],
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
