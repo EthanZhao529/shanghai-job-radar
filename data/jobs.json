@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-24 23:46",
- "count": 174,
+ "updated_at": "2026-12-25 14:25",
+ "count": 172,
  "jobs": [
   {
    "id": "yjs:008167132",
@@ -43,7 +43,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -263,7 +263,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -283,7 +283,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -388,7 +388,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -649,29 +649,6 @@
    "active": true
   },
   {
-   "id": "wd:agilent:4040521",
-   "title": "Field Application Scientist",
-   "company": "安捷伦 Agilent",
-   "city": "上海",
-   "industry": "分析仪器",
-   "url": "https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/China-Remote-Location-Shanghai/Field-Application-Scientist_4040521",
-   "source": "外企官网",
-   "origin": "Workday 官方招聘页",
-   "posted": "2026-11-09",
-   "detail": true,
-   "desc_hint": "master",
-   "score": 54,
-   "track": "env",
-   "kind": "社招",
-   "reasons": [
-    "检测/应用",
-    "环保类公司"
-   ],
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-17",
-   "active": true
-  },
-  {
    "id": "yjs:008163337",
    "title": "国内销售|国际销售|技术支持|发酵管培生|制剂管培生",
    "company": "华朴生命科技有限公司",
@@ -711,7 +688,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -732,7 +709,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -799,27 +776,6 @@
    "active": true
   },
   {
-   "id": "yjs:008146102",
-   "title": "环境实验室实习生",
-   "company": "世索科投资有限公司",
-   "city": "上海",
-   "url": "https://www.yingjiesheng.com/job-008-146-102.html",
-   "posted": "2026-11-09",
-   "source": "应届生求职网",
-   "origin": "前程无忧(51JOB)",
-   "cat": "环境",
-   "score": 51,
-   "track": "env",
-   "kind": "实习",
-   "reasons": [
-    "环境/水/碳",
-    "检测/应用"
-   ],
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "active": true
-  },
-  {
    "id": "yjs:008169886",
    "title": "销售管培生",
    "company": "桂林洁伶工业有限公司",
@@ -837,7 +793,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -859,7 +815,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -880,7 +836,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -1049,7 +1005,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -1069,7 +1025,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -1089,7 +1045,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -1114,26 +1070,6 @@
    "active": true
   },
   {
-   "id": "yjs:008168898",
-   "title": "智能营销顾问",
-   "company": "珍岛信息技术（上海）股份有限公司",
-   "city": "全国",
-   "url": "https://www.yingjiesheng.com/job-008-168-898.html",
-   "posted": "2026-12-17",
-   "source": "应届生求职网",
-   "origin": "五邑大学",
-   "cat": "市场营销",
-   "score": 48,
-   "track": "market",
-   "kind": "社招",
-   "reasons": [
-    "市场/品牌"
-   ],
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-24",
-   "active": true
-  },
-  {
    "id": "yjs:008168753",
    "title": "品牌专员(J10447)",
    "company": "上海承葛生物科技有限公司",
@@ -1150,6 +1086,26 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-17",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "yjs:008168898",
+   "title": "智能营销顾问",
+   "company": "珍岛信息技术（上海）股份有限公司",
+   "city": "全国",
+   "url": "https://www.yingjiesheng.com/job-008-168-898.html",
+   "posted": "2026-12-17",
+   "source": "应届生求职网",
+   "origin": "五邑大学",
+   "cat": "市场营销",
+   "score": 48,
+   "track": "market",
+   "kind": "社招",
+   "reasons": [
+    "市场/品牌"
+   ],
+   "first_seen": "2026-12-18",
    "last_seen": "2026-12-24",
    "active": true
   },
@@ -1230,7 +1186,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -1331,7 +1287,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -1617,7 +1573,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -1661,7 +1617,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -1723,7 +1679,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -1743,7 +1699,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -1763,7 +1719,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -1783,7 +1739,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -1983,7 +1939,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -2367,7 +2323,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -2387,7 +2343,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -2407,7 +2363,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -2427,7 +2383,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -2447,7 +2403,7 @@
     "商务/产品"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -2467,7 +2423,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -2548,7 +2504,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -2828,7 +2784,7 @@
     "销售/客户"
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -2949,7 +2905,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -2969,7 +2925,7 @@
     "检测/应用"
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -3009,7 +2965,7 @@
     "检测/应用"
    ],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -3050,7 +3006,7 @@
     "销售/客户"
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -3092,7 +3048,7 @@
     "销售/客户"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -3112,7 +3068,7 @@
     "商务/产品"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -3132,7 +3088,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -3152,7 +3108,7 @@
     "销售/客户"
    ],
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -3397,7 +3353,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
@@ -3417,7 +3373,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "active": true
   },
   {
