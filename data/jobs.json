@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-25 23:49",
- "count": 174,
+ "updated_at": "2026-12-26 14:12",
+ "count": 175,
  "jobs": [
   {
    "id": "yjs:008167132",
@@ -43,7 +43,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "active": true
   },
   {
@@ -132,7 +132,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "active": true
   },
   {
@@ -284,7 +284,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "active": true
   },
   {
@@ -304,7 +304,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "active": true
   },
   {
@@ -409,7 +409,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "active": true
   },
   {
@@ -709,7 +709,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "active": true
   },
   {
@@ -730,7 +730,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "active": true
   },
   {
@@ -814,7 +814,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "active": true
   },
   {
@@ -836,7 +836,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "active": true
   },
   {
@@ -857,7 +857,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "active": true
   },
   {
@@ -1026,7 +1026,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "active": true
   },
   {
@@ -1046,7 +1046,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "active": true
   },
   {
@@ -1066,7 +1066,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "active": true
   },
   {
@@ -1107,7 +1107,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "active": true
   },
   {
@@ -1207,7 +1207,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "active": true
   },
   {
@@ -1308,7 +1308,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "active": true
   },
   {
@@ -1638,7 +1638,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "active": true
   },
   {
@@ -1684,6 +1684,26 @@
    "active": true
   },
   {
+   "id": "yjs:008171876",
+   "title": "管培生（材料器件BU）",
+   "company": "上海旦迪通信技术有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-171-876.html",
+   "posted": "2026-12-26",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "化学化工",
+   "score": 40,
+   "track": "market",
+   "kind": "校招",
+   "reasons": [
+    "管培生"
+   ],
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "active": true
+  },
+  {
    "id": "yjs:008170911",
    "title": "Program Management Trainee",
    "company": "利勃海尔（中国）有限公司",
@@ -1700,7 +1720,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "active": true
   },
   {
@@ -1720,7 +1740,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "active": true
   },
   {
@@ -1740,7 +1760,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "active": true
   },
   {
@@ -1960,7 +1980,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "active": true
   },
   {
@@ -2344,7 +2364,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "active": true
   },
   {
@@ -2364,7 +2384,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "active": true
   },
   {
@@ -2384,7 +2404,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "active": true
   },
   {
@@ -2404,7 +2424,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "active": true
   },
   {
@@ -2424,7 +2444,7 @@
     "商务/产品"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "active": true
   },
   {
@@ -2525,7 +2545,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "active": true
   },
   {
@@ -2805,7 +2825,7 @@
     "销售/客户"
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "active": true
   },
   {
@@ -2926,7 +2946,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "active": true
   },
   {
@@ -2946,7 +2966,7 @@
     "检测/应用"
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "active": true
   },
   {
@@ -2986,7 +3006,7 @@
     "检测/应用"
    ],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "active": true
   },
   {
@@ -3027,7 +3047,7 @@
     "销售/客户"
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "active": true
   },
   {
@@ -3069,7 +3089,7 @@
     "销售/客户"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "active": true
   },
   {
@@ -3089,7 +3109,7 @@
     "商务/产品"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "active": true
   },
   {
@@ -3129,7 +3149,7 @@
     "销售/客户"
    ],
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "active": true
   },
   {
@@ -3374,7 +3394,7 @@
     "检测/应用"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "active": true
   },
   {
@@ -3394,7 +3414,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "active": true
   },
   {
@@ -3414,7 +3434,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "active": true
   },
   {
