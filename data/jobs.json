@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28 14:56",
- "count": 177,
+ "updated_at": "2026-12-29 03:13",
+ "count": 183,
  "jobs": [
   {
    "id": "yjs:008167132",
@@ -26,6 +26,27 @@
    "active": true
   },
   {
+   "id": "yjs:008172094",
+   "title": "营销管培生",
+   "company": "聚光科技（杭州）股份有限公司",
+   "city": "全国",
+   "url": "https://www.yingjiesheng.com/job-008-172-094.html",
+   "posted": "2026-12-28",
+   "source": "应届生求职网",
+   "origin": "成都理工大学",
+   "cat": "市场营销",
+   "score": 78,
+   "track": "market",
+   "kind": "校招",
+   "reasons": [
+    "市场/品牌",
+    "管培生"
+   ],
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
+   "active": true
+  },
+  {
    "id": "yjs:008166788",
    "title": "营销管培生",
    "company": "思念食品有限公司",
@@ -43,7 +64,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "active": true
   },
   {
@@ -115,15 +136,15 @@
    "active": true
   },
   {
-   "id": "yjs:008172094",
+   "id": "yjs:008172225",
    "title": "营销管培生",
-   "company": "聚光科技（杭州）股份有限公司",
-   "city": "全国",
-   "url": "https://www.yingjiesheng.com/job-008-172-094.html",
+   "company": "上海查尔斯电子有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-172-225.html",
    "posted": "2026-12-28",
    "source": "应届生求职网",
-   "origin": "成都理工大学",
-   "cat": "天文地理",
+   "origin": "前程无忧(51JOB)",
+   "cat": "专业不限",
    "score": 70,
    "track": "market",
    "kind": "校招",
@@ -131,8 +152,8 @@
     "市场/品牌",
     "管培生"
    ],
-   "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
    "active": true
   },
   {
@@ -153,7 +174,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "active": true
   },
   {
@@ -305,7 +326,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "active": true
   },
   {
@@ -325,7 +346,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "active": true
   },
   {
@@ -346,7 +367,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "active": true
   },
   {
@@ -367,7 +388,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "active": true
   },
   {
@@ -392,6 +413,51 @@
    "active": true
   },
   {
+   "id": "yjs:008172412",
+   "title": "新媒体运营实习生（网络推广/互联网获客/SEO/GEO）",
+   "company": "英格尔检测技术服务（上海）有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-172-412.html",
+   "posted": "2026-12-28",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "媒体广告",
+   "score": 61,
+   "track": "cross",
+   "kind": "实习",
+   "reasons": [
+    "专业×市场交叉",
+    "市场/品牌",
+    "运营/内容",
+    "环保类公司"
+   ],
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "active": true
+  },
+  {
+   "id": "yjs:008172386",
+   "title": "集团管培生（材料、化工专业）",
+   "company": "上海锦源晟新能源材料集团有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-172-386.html",
+   "posted": "2026-12-28",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "化学化工",
+   "score": 58,
+   "track": "cross",
+   "kind": "校招",
+   "reasons": [
+    "专业×市场交叉",
+    "管培生",
+    "环保类公司"
+   ],
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "active": true
+  },
+  {
    "id": "yjs:008170436",
    "title": "达人商务运营（2027届可转正）",
    "company": "伊梭（上海）国际贸易有限公司",
@@ -409,7 +475,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "active": true
   },
   {
@@ -431,7 +497,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "active": true
   },
   {
@@ -585,6 +651,27 @@
    "active": true
   },
   {
+   "id": "yjs:008172047",
+   "title": "运营管培生",
+   "company": "上海哈啰普惠科技有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-172-047.html",
+   "posted": "2026-12-28",
+   "source": "应届生求职网",
+   "origin": "江西农业大学",
+   "cat": "专业不限",
+   "score": 55,
+   "track": "market",
+   "kind": "校招",
+   "reasons": [
+    "运营/内容",
+    "管培生"
+   ],
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "active": true
+  },
+  {
    "id": "yjs:008172139",
    "title": "两轮出行事业部运营管培生",
    "company": "上海哈啰普惠科技有限公司",
@@ -602,28 +689,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28",
-   "active": true
-  },
-  {
-   "id": "yjs:008172138",
-   "title": "运营管培生",
-   "company": "上海哈啰普惠科技有限公司",
-   "city": "全国",
-   "url": "https://www.yingjiesheng.com/job-008-172-138.html",
-   "posted": "2026-12-25",
-   "source": "应届生求职网",
-   "origin": "湖南科技大学",
-   "cat": "专业不限",
-   "score": 55,
-   "track": "market",
-   "kind": "校招",
-   "reasons": [
-    "运营/内容",
-    "管培生"
-   ],
-   "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "active": true
   },
   {
@@ -751,7 +817,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "active": true
   },
   {
@@ -772,7 +838,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "active": true
   },
   {
@@ -856,7 +922,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "active": true
   },
   {
@@ -878,7 +944,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "active": true
   },
   {
@@ -899,7 +965,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "active": true
   },
   {
@@ -1068,7 +1134,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "active": true
   },
   {
@@ -1088,7 +1154,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "active": true
   },
   {
@@ -1108,7 +1174,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "active": true
   },
   {
@@ -1149,7 +1215,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "active": true
   },
   {
@@ -1249,7 +1315,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "active": true
   },
   {
@@ -1350,7 +1416,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "active": true
   },
   {
@@ -1390,7 +1456,7 @@
     "环境/水/碳"
    ],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "active": true
   },
   {
@@ -1663,6 +1729,27 @@
    "active": true
   },
   {
+   "id": "yjs:008172345",
+   "title": "新媒体运营实习生",
+   "company": "上海兰台信息技术有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-172-345.html",
+   "posted": "2026-12-28",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "管理",
+   "score": 43,
+   "track": "market",
+   "kind": "实习",
+   "reasons": [
+    "市场/品牌",
+    "运营/内容"
+   ],
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "active": true
+  },
+  {
    "id": "yjs:008160418",
    "title": "达人商务运营",
    "company": "伊梭（上海）国际贸易有限公司",
@@ -1680,7 +1767,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "active": true
   },
   {
@@ -1742,7 +1829,27 @@
     "管培生"
    ],
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
+   "active": true
+  },
+  {
+   "id": "yjs:008172223",
+   "title": "经理助理管培生",
+   "company": "上海查尔斯电子有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-172-223.html",
+   "posted": "2026-12-28",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "专业不限",
+   "score": 40,
+   "track": "market",
+   "kind": "校招",
+   "reasons": [
+    "管培生"
+   ],
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
    "active": true
   },
   {
@@ -1762,7 +1869,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "active": true
   },
   {
@@ -1782,27 +1889,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-28",
-   "active": true
-  },
-  {
-   "id": "yjs:008170982",
-   "title": "阿迪达斯上海南东品牌中心库房管理员",
-   "company": "阿迪达斯体育（中国）有限公司",
-   "city": "上海",
-   "url": "https://www.yingjiesheng.com/job-008-170-982.html",
-   "posted": "2026-12-23",
-   "source": "应届生求职网",
-   "origin": "前程无忧(51JOB)",
-   "cat": "管理",
-   "score": 40,
-   "track": "market",
-   "kind": "社招",
-   "reasons": [
-    "市场/品牌"
-   ],
-   "first_seen": "2026-12-23",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "active": true
   },
   {
@@ -1820,6 +1907,26 @@
    "kind": "校招",
    "reasons": [
     "管培生"
+   ],
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-29",
+   "active": true
+  },
+  {
+   "id": "yjs:008170982",
+   "title": "阿迪达斯上海南东品牌中心库房管理员",
+   "company": "阿迪达斯体育（中国）有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-170-982.html",
+   "posted": "2026-12-23",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "管理",
+   "score": 40,
+   "track": "market",
+   "kind": "社招",
+   "reasons": [
+    "市场/品牌"
    ],
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-28",
@@ -2246,7 +2353,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "active": true
   },
   {
@@ -2386,7 +2493,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "active": true
   },
   {
@@ -2406,7 +2513,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "active": true
   },
   {
@@ -2426,7 +2533,27 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
+   "active": true
+  },
+  {
+   "id": "yjs:008171035",
+   "title": "产品商务专员",
+   "company": "上海那吒海洋科技有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-171-035.html",
+   "posted": "2026-12-24",
+   "source": "应届生求职网",
+   "origin": "盐城工学院",
+   "cat": "市场营销",
+   "score": 36,
+   "track": "market",
+   "kind": "社招",
+   "reasons": [
+    "商务/产品"
+   ],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-29",
    "active": true
   },
   {
@@ -2446,7 +2573,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "active": true
   },
   {
@@ -2466,7 +2593,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "active": true
   },
   {
@@ -2486,7 +2613,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "active": true
   },
   {
@@ -2506,7 +2633,7 @@
     "商务/产品"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "active": true
   },
   {
@@ -2607,7 +2734,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "active": true
   },
   {
@@ -2867,7 +2994,7 @@
     "销售/客户"
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "active": true
   },
   {
@@ -3008,7 +3135,7 @@
     "检测/应用"
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "active": true
   },
   {
@@ -3115,6 +3242,26 @@
    "active": true
   },
   {
+   "id": "yjs:008172433",
+   "title": "业务推广实习生-上海",
+   "company": "上海复宏汉霖生物技术股份有限公司",
+   "city": "不限城市",
+   "url": "https://www.yingjiesheng.com/job-008-172-433.html",
+   "posted": "2026-12-28",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "专业不限",
+   "score": 28,
+   "track": "market",
+   "kind": "实习",
+   "reasons": [
+    "市场/品牌"
+   ],
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "active": true
+  },
+  {
    "id": "yjs:008171319",
    "title": "海外销售工程师",
    "company": "上海锐开电气设备有限公司",
@@ -3131,27 +3278,7 @@
     "销售/客户"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-28",
-   "active": true
-  },
-  {
-   "id": "yjs:008171035",
-   "title": "产品商务专员",
-   "company": "上海那吒海洋科技有限公司",
-   "city": "上海",
-   "url": "https://www.yingjiesheng.com/job-008-171-035.html",
-   "posted": "2026-12-24",
-   "source": "应届生求职网",
-   "origin": "盐城工学院",
-   "cat": "管理",
-   "score": 28,
-   "track": "market",
-   "kind": "社招",
-   "reasons": [
-    "商务/产品"
-   ],
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "active": true
   },
   {
@@ -3191,7 +3318,7 @@
     "销售/客户"
    ],
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "active": true
   },
   {
@@ -3436,7 +3563,7 @@
     "检测/应用"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "active": true
   },
   {
@@ -3456,7 +3583,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "active": true
   },
   {
@@ -3476,7 +3603,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "active": true
   },
   {
