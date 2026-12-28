@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-27 23:27",
- "count": 175,
+ "updated_at": "2026-12-28 14:56",
+ "count": 177,
  "jobs": [
   {
    "id": "yjs:008167132",
@@ -43,7 +43,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -115,6 +115,27 @@
    "active": true
   },
   {
+   "id": "yjs:008172094",
+   "title": "营销管培生",
+   "company": "聚光科技（杭州）股份有限公司",
+   "city": "全国",
+   "url": "https://www.yingjiesheng.com/job-008-172-094.html",
+   "posted": "2026-12-28",
+   "source": "应届生求职网",
+   "origin": "成都理工大学",
+   "cat": "天文地理",
+   "score": 70,
+   "track": "market",
+   "kind": "校招",
+   "reasons": [
+    "市场/品牌",
+    "管培生"
+   ],
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "active": true
+  },
+  {
    "id": "yjs:008171827",
    "title": "学术推广管培生（眼科业务）-2027届校招",
    "company": "深圳市康哲药业有限公司",
@@ -132,7 +153,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -284,7 +305,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -304,7 +325,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -325,7 +346,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -346,7 +367,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -367,28 +388,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-27",
-   "active": true
-  },
-  {
-   "id": "yjs:008148808",
-   "title": "环保工程师",
-   "company": "上海臻丰环保科技有限公司",
-   "city": "上海",
-   "url": "https://www.yingjiesheng.com/job-008-148-808.html",
-   "posted": "2026-11-12",
-   "source": "应届生求职网",
-   "origin": "前程无忧(51JOB)",
-   "cat": "环境",
-   "score": 63,
-   "track": "env",
-   "kind": "社招",
-   "reasons": [
-    "环境/水/碳",
-    "环保类公司"
-   ],
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -409,7 +409,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -431,7 +431,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -585,6 +585,48 @@
    "active": true
   },
   {
+   "id": "yjs:008172139",
+   "title": "两轮出行事业部运营管培生",
+   "company": "上海哈啰普惠科技有限公司",
+   "city": "全国",
+   "url": "https://www.yingjiesheng.com/job-008-172-139.html",
+   "posted": "2026-12-25",
+   "source": "应届生求职网",
+   "origin": "湖南科技大学",
+   "cat": "专业不限",
+   "score": 55,
+   "track": "market",
+   "kind": "校招",
+   "reasons": [
+    "运营/内容",
+    "管培生"
+   ],
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "active": true
+  },
+  {
+   "id": "yjs:008172138",
+   "title": "运营管培生",
+   "company": "上海哈啰普惠科技有限公司",
+   "city": "全国",
+   "url": "https://www.yingjiesheng.com/job-008-172-138.html",
+   "posted": "2026-12-25",
+   "source": "应届生求职网",
+   "origin": "湖南科技大学",
+   "cat": "专业不限",
+   "score": 55,
+   "track": "market",
+   "kind": "校招",
+   "reasons": [
+    "运营/内容",
+    "管培生"
+   ],
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "active": true
+  },
+  {
    "id": "yjs:008164548",
    "title": "新媒体运营",
    "company": "上海极达空调设备有限公司",
@@ -709,7 +751,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -730,7 +772,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -814,7 +856,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -836,7 +878,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -857,7 +899,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1026,7 +1068,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1046,7 +1088,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1066,7 +1108,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1107,7 +1149,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1207,7 +1249,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1308,7 +1350,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1348,7 +1390,7 @@
     "环境/水/碳"
    ],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1638,7 +1680,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1684,6 +1726,26 @@
    "active": true
   },
   {
+   "id": "yjs:008172039",
+   "title": "总裁办管培生（项目管理）",
+   "company": "上海济嘉投资有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-172-039.html",
+   "posted": "2026-12-28",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "天文地理",
+   "score": 40,
+   "track": "market",
+   "kind": "校招",
+   "reasons": [
+    "管培生"
+   ],
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "active": true
+  },
+  {
    "id": "yjs:008171876",
    "title": "管培生（材料器件BU）",
    "company": "上海旦迪通信技术有限公司",
@@ -1700,7 +1762,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1720,7 +1782,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1740,7 +1802,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1760,7 +1822,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -2184,7 +2246,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -2324,7 +2386,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -2344,7 +2406,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -2364,7 +2426,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -2384,7 +2446,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -2404,7 +2466,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -2424,7 +2486,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -2444,7 +2506,7 @@
     "商务/产品"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -2545,7 +2607,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -2789,26 +2851,6 @@
    "active": true
   },
   {
-   "id": "yjs:008148518",
-   "title": "EHS Intern",
-   "company": "捷普科技（上海）有限公司",
-   "city": "上海",
-   "url": "https://www.yingjiesheng.com/job-008-148-518.html",
-   "posted": "2026-11-12",
-   "source": "应届生求职网",
-   "origin": "前程无忧(51JOB)",
-   "cat": "环境",
-   "score": 36,
-   "track": "env",
-   "kind": "实习",
-   "reasons": [
-    "环境/水/碳"
-   ],
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-08",
-   "active": true
-  },
-  {
    "id": "yjs:008170838",
    "title": "校招-国内销售(J10091)",
    "company": "中邮科技股份有限公司",
@@ -2825,7 +2867,7 @@
     "销售/客户"
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -2946,7 +2988,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -2966,7 +3008,7 @@
     "检测/应用"
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -3006,7 +3048,7 @@
     "检测/应用"
    ],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -3047,7 +3089,7 @@
     "销售/客户"
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -3089,7 +3131,7 @@
     "销售/客户"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -3109,7 +3151,7 @@
     "商务/产品"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -3149,7 +3191,7 @@
     "销售/客户"
    ],
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -3394,7 +3436,7 @@
     "检测/应用"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -3414,7 +3456,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -3434,7 +3476,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
