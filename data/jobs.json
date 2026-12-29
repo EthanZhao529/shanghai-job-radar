@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-29 03:13",
- "count": 183,
+ "updated_at": "2026-12-29 15:23",
+ "count": 187,
  "jobs": [
   {
    "id": "yjs:008167132",
@@ -651,6 +651,27 @@
    "active": true
   },
   {
+   "id": "yjs:008172647",
+   "title": "水利部派驻流域管理机构（长江水利委员会）所属事业单位",
+   "company": "水利部派驻流域管理机构（长江水利委员会）所属事业单位",
+   "city": "北京上海湖南重庆其它",
+   "url": "https://www.yingjiesheng.com/job-008-172-647.html",
+   "posted": "2026-12-29",
+   "source": "应届生求职网",
+   "origin": "高校人才网",
+   "cat": "管理",
+   "score": 55,
+   "track": "env",
+   "kind": "社招",
+   "reasons": [
+    "环境/水/碳",
+    "环保类公司"
+   ],
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "active": true
+  },
+  {
    "id": "yjs:008172047",
    "title": "运营管培生",
    "company": "上海哈啰普惠科技有限公司",
@@ -1115,6 +1136,26 @@
    ],
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-04",
+   "active": true
+  },
+  {
+   "id": "yjs:008172517",
+   "title": "市场推广员",
+   "company": "杭州良益农业开发有限公司",
+   "city": "全国",
+   "url": "https://www.yingjiesheng.com/job-008-172-517.html",
+   "posted": "2026-12-29",
+   "source": "应届生求职网",
+   "origin": "海南大学",
+   "cat": "市场营销",
+   "score": 48,
+   "track": "market",
+   "kind": "社招",
+   "reasons": [
+    "市场/品牌"
+   ],
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
    "active": true
   },
   {
@@ -1680,6 +1721,28 @@
    ],
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-09",
+   "active": true
+  },
+  {
+   "id": "yjs:008172682",
+   "title": "市场部实习生 (Digital Marketing) ID226337",
+   "company": "南德认证检测（中国）有限公司上海分公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-172-682.html",
+   "posted": "2026-12-29",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "市场营销",
+   "score": 46,
+   "track": "cross",
+   "kind": "实习",
+   "reasons": [
+    "专业×市场交叉",
+    "市场/品牌",
+    "环保类公司"
+   ],
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
    "active": true
   },
   {
@@ -2513,6 +2576,26 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-04",
+   "last_seen": "2026-12-29",
+   "active": true
+  },
+  {
+   "id": "yjs:008172676",
+   "title": "市场营销实习生",
+   "company": "桦洁商贸（上海）有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-172-676.html",
+   "posted": "2026-12-29",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "市场营销",
+   "score": 36,
+   "track": "market",
+   "kind": "实习",
+   "reasons": [
+    "市场/品牌"
+   ],
+   "first_seen": "2026-12-29",
    "last_seen": "2026-12-29",
    "active": true
   },
