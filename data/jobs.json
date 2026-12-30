@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-30 14:49",
- "count": 195,
+ "updated_at": "2026-12-31 01:06",
+ "count": 200,
  "jobs": [
   {
    "id": "yjs:008167132",
@@ -43,7 +43,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -64,7 +64,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -153,7 +153,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -326,7 +326,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -367,7 +367,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -388,7 +388,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -432,7 +432,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -454,7 +454,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -475,7 +475,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -497,7 +497,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -651,6 +651,27 @@
    "active": true
   },
   {
+   "id": "yjs:008173247",
+   "title": "婚庆新媒体运营",
+   "company": "上海虹懿餐饮管理服务有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-173-247.html",
+   "posted": "2026-12-30",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "管理",
+   "score": 55,
+   "track": "market",
+   "kind": "社招",
+   "reasons": [
+    "市场/品牌",
+    "运营/内容"
+   ],
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "active": true
+  },
+  {
    "id": "yjs:008172647",
    "title": "水利部派驻流域管理机构（长江水利委员会）所属事业单位",
    "company": "水利部派驻流域管理机构（长江水利委员会）所属事业单位",
@@ -659,7 +680,7 @@
    "posted": "2026-12-29",
    "source": "应届生求职网",
    "origin": "高校人才网",
-   "cat": "管理",
+   "cat": "媒体广告",
    "score": 55,
    "track": "env",
    "kind": "社招",
@@ -668,7 +689,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -689,7 +710,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -710,7 +731,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -838,7 +859,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -859,7 +880,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -943,7 +964,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -1176,7 +1197,7 @@
     "检测/应用"
    ],
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -1196,7 +1217,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -1216,7 +1237,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -1236,7 +1257,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -1256,7 +1277,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -1317,7 +1338,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -1417,7 +1438,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -1558,7 +1579,7 @@
     "环境/水/碳"
    ],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -1803,7 +1824,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -1891,7 +1912,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -1953,7 +1974,47 @@
     "管培生"
    ],
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
+   "active": true
+  },
+  {
+   "id": "yjs:008173229",
+   "title": "市场业务专员",
+   "company": "上海极睿驰工程技术有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-173-229.html",
+   "posted": "2026-12-30",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "管理",
+   "score": 40,
+   "track": "market",
+   "kind": "社招",
+   "reasons": [
+    "市场/品牌"
+   ],
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "active": true
+  },
+  {
+   "id": "yjs:008173047",
+   "title": "管培生（J10554）",
+   "company": "科济生物医药（上海）有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-173-047.html",
+   "posted": "2026-12-30",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "管理",
+   "score": 40,
+   "track": "market",
+   "kind": "校招",
+   "reasons": [
+    "管培生"
+   ],
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -1973,7 +2034,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -1993,7 +2054,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -2033,7 +2094,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -2053,7 +2114,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -2497,7 +2558,7 @@
     "管培生"
    ],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -2637,7 +2698,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -2657,7 +2718,7 @@
     "环保类公司"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -2677,7 +2738,27 @@
     "环境/水/碳"
    ],
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
+   "active": true
+  },
+  {
+   "id": "yjs:008173240",
+   "title": "Marketing Intern(市场分析） (MJ000317)",
+   "company": "德莎胶带（上海）有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-173-240.html",
+   "posted": "2026-12-30",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "市场营销",
+   "score": 36,
+   "track": "market",
+   "kind": "实习",
+   "reasons": [
+    "市场/品牌"
+   ],
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -2697,7 +2778,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -2717,7 +2798,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -2737,7 +2818,7 @@
     "商务/产品"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -2757,7 +2838,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -2777,7 +2858,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -2797,7 +2878,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -3178,7 +3259,7 @@
     "销售/客户"
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -3299,7 +3380,7 @@
     "检测/应用"
    ],
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -3339,7 +3420,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -3359,7 +3440,7 @@
     "检测/应用"
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -3466,6 +3547,26 @@
    "active": true
   },
   {
+   "id": "yjs:008173174",
+   "title": "市场实习生",
+   "company": "安乃达驱动技术（上海）股份有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-173-174.html",
+   "posted": "2026-12-30",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "管理",
+   "score": 28,
+   "track": "market",
+   "kind": "实习",
+   "reasons": [
+    "市场/品牌"
+   ],
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "active": true
+  },
+  {
    "id": "yjs:008172784",
    "title": "市场部门实习生",
    "company": "连卡佛百货商贸（上海）有限公司",
@@ -3482,7 +3583,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -3502,7 +3603,7 @@
     "市场/品牌"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -3522,7 +3623,7 @@
     "销售/客户"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -3562,7 +3663,7 @@
     "销售/客户"
    ],
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -3807,7 +3908,7 @@
     "运营/内容"
    ],
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -3827,7 +3928,7 @@
     "检测/应用"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
