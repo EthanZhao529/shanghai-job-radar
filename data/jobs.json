@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-31 01:06",
- "count": 200,
+ "updated_at": "2026-12-31 14:48",
+ "count": 204,
  "jobs": [
   {
    "id": "yjs:008167132",
@@ -108,6 +108,27 @@
    ],
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-22",
+   "active": true
+  },
+  {
+   "id": "yjs:008050109",
+   "title": "技术管理储备生(海外销售及市场营销方向)",
+   "company": "上海申沃客车有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-050-109.html",
+   "posted": "2026-12-31",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "市场营销",
+   "score": 73,
+   "track": "market",
+   "kind": "校招",
+   "reasons": [
+    "市场/品牌",
+    "销售/客户"
+   ],
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
@@ -1181,6 +1202,26 @@
    "active": true
   },
   {
+   "id": "yjs:008173504",
+   "title": "市场营销策划专员",
+   "company": "艾丽特（上海）技术开发有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-173-504.html",
+   "posted": "2026-12-31",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "市场营销",
+   "score": 48,
+   "track": "market",
+   "kind": "社招",
+   "reasons": [
+    "市场/品牌"
+   ],
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "active": true
+  },
+  {
    "id": "yjs:008172987",
    "title": "技术支持工程师（2027届）(J11840)",
    "company": "上海派能能源科技股份有限公司",
@@ -1241,26 +1282,6 @@
    "active": true
   },
   {
-   "id": "yjs:008170355",
-   "title": "酒店管培生",
-   "company": "吉泰酒店集团有限公司",
-   "city": "上海",
-   "url": "https://www.yingjiesheng.com/job-008-170-355.html",
-   "posted": "2026-12-22",
-   "source": "应届生求职网",
-   "origin": "前程无忧(51JOB)",
-   "cat": "市场营销",
-   "score": 48,
-   "track": "market",
-   "kind": "校招",
-   "reasons": [
-    "管培生"
-   ],
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-31",
-   "active": true
-  },
-  {
    "id": "yjs:008170247",
    "title": "新媒体助理",
    "company": "上海仁才汇文化创意有限公司",
@@ -1275,6 +1296,26 @@
    "kind": "社招",
    "reasons": [
     "市场/品牌"
+   ],
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-31",
+   "active": true
+  },
+  {
+   "id": "yjs:008170355",
+   "title": "酒店管培生",
+   "company": "吉泰酒店集团有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-170-355.html",
+   "posted": "2026-12-22",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "市场营销",
+   "score": 48,
+   "track": "market",
+   "kind": "校招",
+   "reasons": [
+    "管培生"
    ],
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-31",
@@ -3547,6 +3588,26 @@
    "active": true
   },
   {
+   "id": "yjs:008173487",
+   "title": "品牌管理实习生",
+   "company": "赛多利斯（上海）企业管理有限公司",
+   "city": "上海",
+   "url": "https://www.yingjiesheng.com/job-008-173-487.html",
+   "posted": "2026-12-31",
+   "source": "应届生求职网",
+   "origin": "前程无忧(51JOB)",
+   "cat": "管理",
+   "score": 28,
+   "track": "market",
+   "kind": "实习",
+   "reasons": [
+    "市场/品牌"
+   ],
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "active": true
+  },
+  {
    "id": "yjs:008173174",
    "title": "市场实习生",
    "company": "安乃达驱动技术（上海）股份有限公司",
@@ -3889,6 +3950,26 @@
    ],
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-11",
+   "active": true
+  },
+  {
+   "id": "yjs:008173340",
+   "title": "收银管理员|餐厅服务员岗|食品安全检测岗|后厨烹饪岗|中西面点岗",
+   "company": "北京满座儿餐饮公司",
+   "city": "北京上海南京浙江",
+   "url": "https://www.yingjiesheng.com/job-008-173-340.html",
+   "posted": "2026-12-31",
+   "source": "应届生求职网",
+   "origin": "漯河食品职业学院",
+   "cat": "管理",
+   "score": 25,
+   "track": "env",
+   "kind": "社招",
+   "reasons": [
+    "检测/应用"
+   ],
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
